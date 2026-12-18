@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mrs. Mackey’s English · Room 214</title>
 <meta name="description" content="Mrs. Mackey’s English class hub: agenda, current unit, readings, study guides, grammar tutorials, a writing studio, skill games and resources.">
-<meta name="theme-color" content="#FBF6EE">
+<meta name="theme-color" content="#F8F6F1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
@@ -16,18 +16,20 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
 :root{
-  --paper:#FBF6EE;--paper-2:#F3EADB;--card:#FFFDF9;--card-2:#FFF9F0;
-  --ink:#2A2320;--ink-2:#5C524A;--ink-3:#8E8378;--line:#ECE2D3;--line-2:#DDCFBA;
-  --accent:#D65F3A;--accent-soft:#FBE3D6;
-  --sage:#4F8160;--sage-soft:#DCEBDD;
-  --mustard:#C98F12;--mustard-soft:#FAEDCB;
-  --plum:#7B5583;--plum-soft:#EEE0F0;
-  --sky:#3F78B5;--sky-soft:#DCE9F6;
-  --rose:#CF5470;--rose-soft:#FADDE3;
-  --good:#3E8E5B;--bad:#C9463D;
-  --shadow-sm:0 1px 2px rgba(70,45,20,.05),0 2px 10px rgba(70,45,20,.05);
-  --shadow:0 2px 4px rgba(70,45,20,.04),0 14px 34px -10px rgba(70,45,20,.18);
-  --shadow-lg:0 40px 80px -24px rgba(50,30,10,.35);
+  /* soft, calming palette — edit these to re-color the whole site */
+  --paper:#F8F6F1;--paper-2:#EFEDE6;--card:#FFFFFF;--card-2:#FBFAF7;
+  --ink:#3D4250;--ink-2:#626877;--ink-3:#9198A5;--line:#E7E4DB;--line-2:#D8D4C8;
+  --accent:#D27463;--accent-soft:#FBE7E1;
+  --sage:#5A927C;--sage-soft:#E1EFE7;
+  --mustard:#C2913A;--mustard-soft:#F8EED6;
+  --plum:#8573B5;--plum-soft:#ECE8F6;
+  --sky:#568BC0;--sky-soft:#E2ECF7;
+  --rose:#CC7890;--rose-soft:#F8E4EA;
+  --primary:#5A927C;--primary-ink:#FFFFFF;
+  --good:#4E9A6E;--bad:#D0655A;
+  --shadow-sm:0 1px 2px rgba(60,70,90,.05),0 2px 10px rgba(60,70,90,.05);
+  --shadow:0 2px 4px rgba(60,70,90,.04),0 14px 34px -12px rgba(60,70,90,.16);
+  --shadow-lg:0 40px 80px -24px rgba(50,60,90,.3);
   --r:24px;--r-sm:16px;--r-xs:11px;
   --f-display:"Fraunces",Georgia,"Times New Roman",serif;
   --f-body:"Nunito",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -35,19 +37,21 @@ html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
   --ease:cubic-bezier(.2,.8,.2,1);
   --bn-h:66px;
 }
+/* optional "dusk" reading mode — soft slate blue, never black */
 [data-theme=dark]{
-  --paper:#16130F;--paper-2:#1E1A15;--card:#221D18;--card-2:#28221C;
-  --ink:#F4ECDF;--ink-2:#CDC1B2;--ink-3:#968A7D;--line:#342C25;--line-2:#473D33;
-  --accent:#F2845C;--accent-soft:#3B2318;
-  --sage:#8EC29C;--sage-soft:#1D2B21;
-  --mustard:#F1C45A;--mustard-soft:#33290F;
-  --plum:#CDA3D6;--plum-soft:#2D2131;
-  --sky:#8DBBEA;--sky-soft:#192636;
-  --rose:#F38FA3;--rose-soft:#381D24;
-  --good:#7BCB93;--bad:#F08478;
-  --shadow-sm:0 1px 2px rgba(0,0,0,.3);
-  --shadow:0 14px 34px -12px rgba(0,0,0,.6);
-  --shadow-lg:0 40px 80px -24px rgba(0,0,0,.7);
+  --paper:#2B3144;--paper-2:#333A50;--card:#363E56;--card-2:#3B435C;
+  --ink:#EEF0F6;--ink-2:#C9CEDB;--ink-3:#9EA5B8;--line:#465068;--line-2:#56607A;
+  --accent:#F2A595;--accent-soft:#4B4052;
+  --sage:#9AD0B7;--sage-soft:#3A4B52;
+  --mustard:#EBC77A;--mustard-soft:#4A4740;
+  --plum:#C2B4EC;--plum-soft:#454462;
+  --sky:#9DC3EB;--sky-soft:#394A66;
+  --rose:#F0A8BE;--rose-soft:#4C4058;
+  --primary:#8FC7AE;--primary-ink:#233033;
+  --good:#8FD3A8;--bad:#F29A8E;
+  --shadow-sm:0 1px 2px rgba(10,15,30,.2);
+  --shadow:0 14px 34px -14px rgba(10,15,30,.45);
+  --shadow-lg:0 40px 80px -24px rgba(10,15,30,.55);
 }
 body{
   font-family:var(--f-body);background:var(--paper);color:var(--ink);
@@ -123,9 +127,12 @@ main{position:relative;padding:28px 0 80px;min-height:70vh}
 .topbar.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(60,40,20,.4)}
 .topbar-in{display:flex;align-items:center;gap:16px;height:70px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
-.brand-mark{width:42px;height:42px;border-radius:14px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:800;font-size:1.45rem;font-style:italic;transform:rotate(-6deg);box-shadow:3px 3px 0 var(--mustard);transition:transform .4s var(--ease)}
+.brand-mark{width:42px;height:42px;border-radius:14px;background:var(--primary);color:var(--primary-ink);display:grid;place-items:center;font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:800;font-size:1.45rem;font-style:italic;transform:rotate(-6deg);box-shadow:3px 3px 0 var(--mustard-soft),3px 3px 0 1px color-mix(in srgb,var(--mustard) 40%,transparent);transition:transform .4s var(--ease)}
 .brand:hover .brand-mark{transform:rotate(4deg) scale(1.05)}
-.brand-text{line-height:1.1}
+.brand-text{line-height:1.1;min-width:0}
+.brand{min-width:0}
+.brand-text b,.brand-text small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:480px){.grade-chip .i{display:none}.grade-chip{padding:0 11px;height:40px}#themeBtn{width:40px;height:40px}.topbar-in{gap:10px}.brand-mark{width:38px;height:38px;font-size:1.3rem}}
 .brand-text b{display:block;font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-size:1.15rem;font-weight:800;letter-spacing:-.01em}
 .brand-text small{font-family:var(--f-hand);font-size:1.08rem;color:var(--accent);font-weight:700}
 .topnav{display:flex;gap:2px;margin-left:auto;background:color-mix(in srgb,var(--paper-2) 70%,transparent);padding:5px;border-radius:999px;border:1px solid var(--line)}
@@ -169,8 +176,8 @@ main{position:relative;padding:28px 0 80px;min-height:70vh}
 a.card{display:block;text-decoration:none;color:inherit}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;font-size:.98rem;text-decoration:none;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .25s,background .2s,color .2s;white-space:nowrap;user-select:none;-webkit-tap-highlight-color:transparent}
 .btn:active{transform:scale(.97)}
-.btn.primary{background:var(--ink);color:var(--paper);box-shadow:0 8px 20px -10px rgba(40,25,10,.6)}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px -12px rgba(40,25,10,.6)}
+.btn.primary{background:var(--primary);color:var(--primary-ink);box-shadow:0 8px 20px -10px color-mix(in srgb,var(--primary) 85%,transparent)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px -12px color-mix(in srgb,var(--primary) 85%,transparent)}
 .btn.accent{background:var(--accent);color:#fff;box-shadow:0 8px 20px -10px color-mix(in srgb,var(--accent) 80%,transparent)}
 .btn.accent:hover{transform:translateY(-2px)}
 .btn.ghost{border-color:var(--line-2);background:var(--card)}
@@ -273,7 +280,7 @@ textarea.input{resize:vertical;min-height:90px;line-height:1.55}
 .big-num{font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-size:4rem;font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--c,var(--ink))}
 .wotd-word{font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-size:2.1rem;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-top:8px}
 .wotd-pos{font-style:italic;color:var(--ink-3);font-family:var(--f-display)}
-.quote-card{background:var(--ink);color:var(--paper);border:0;overflow:hidden}
+.quote-card{background:linear-gradient(135deg,var(--plum-soft),var(--sky-soft));color:var(--ink);border:0;overflow:hidden}
 .quote-card blockquote{font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-style:italic;font-size:1.35rem;line-height:1.3;font-weight:500;margin-top:12px}
 .quote-card cite{display:block;margin-top:14px;font-style:normal;font-weight:800;font-size:.9rem;opacity:.7}
 .quote-card .qmark{position:absolute;right:14px;top:-18px;font-family:var(--f-display);font-size:11rem;line-height:1;color:var(--accent);opacity:.35;pointer-events:none}
@@ -287,12 +294,38 @@ textarea.input{resize:vertical;min-height:90px;line-height:1.55}
 .feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
 @media (max-width:700px){.feed{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:4px 22px 18px;scrollbar-width:none}.feed::-webkit-scrollbar{display:none}.feed>*{flex:0 0 82%;scroll-snap-align:start}}
 .feed-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.feed-art{height:120px;position:relative;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#1a1410));color:#fff;overflow:hidden}
-.feed-art .chip{background:rgba(255,255,255,.22);color:#fff;backdrop-filter:blur(6px)}
-.feed-art svg.deco{position:absolute;right:-18px;top:-18px;width:150px;height:150px;opacity:.28;stroke:#fff}
+.feed-art{height:150px;position:relative;display:flex;align-items:flex-end;padding:14px 16px;background:linear-gradient(135deg,var(--soft),color-mix(in srgb,var(--c) 30%,var(--soft)));color:var(--c);overflow:hidden}
+.feed-art .chip{background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--c);position:relative;z-index:2;box-shadow:var(--shadow-sm)}
+.feed-art .fart{position:absolute;inset:0;width:100%;height:100%;transition:transform .6s var(--ease)}
+.feed-card:hover .fart{transform:scale(1.05) rotate(-1deg)}
+.feed-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .feed-body{padding:18px 20px 22px}
 .feed-body h3{font-size:1.15rem}
 .feed-body p{color:var(--ink-2);font-size:.93rem;margin-top:8px}
+
+/* grade selector */
+.grade-chip{display:flex;align-items:center;gap:7px;height:44px;padding:0 14px;border-radius:14px;background:var(--soft);color:var(--c);font-weight:900;font-size:.88rem;border:1px solid color-mix(in srgb,var(--c) 25%,transparent);white-space:nowrap;transition:transform .2s var(--ease)}
+.grade-chip:hover{transform:translateY(-1px)}
+.grade-chip .i{width:18px;height:18px}
+.gradebar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 22px;max-width:660px}
+.gradebar button{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font-weight:800;color:var(--ink-2);text-align:left;transition:all .25s var(--ease)}
+.gradebar button:hover{border-color:var(--c)}
+.gradebar b{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--soft);color:var(--c);font-family:var(--f-display);font-size:1.05rem;flex:none;transition:all .25s}
+.gradebar span{font-size:.86rem}
+.gradebar [aria-selected=true]{border-color:var(--c);background:var(--soft);color:var(--ink);box-shadow:var(--shadow-sm)}
+.gradebar [aria-selected=true] b{background:var(--c);color:#fff}
+@media (max-width:600px){.gradebar span{display:none}.gradebar button{justify-content:center;padding:8px}}
+.grade-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.grade-card{display:flex;flex-direction:column;gap:12px;text-align:left;cursor:pointer;overflow:hidden}
+.grade-card::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;background:var(--soft);transition:transform .5s var(--ease)}
+.grade-card:hover::after{transform:scale(1.15)}
+.grade-card>*{position:relative;z-index:1}
+.grade-card .gnum{font-family:var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:900;font-style:italic;font-size:3.4rem;line-height:.9;color:var(--c);letter-spacing:-.04em}
+.grade-card h3{margin-top:4px}
+.grade-card p{font-size:.9rem;color:var(--ink-2);margin-top:4px}
+.grade-card .chip{align-self:flex-start;margin-top:auto}
+.grade-card.on{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+@media (max-width:860px){.grade-chip span{font-size:.82rem}}
 
 /* =========================================================
    AGENDA / CALENDAR
@@ -334,11 +367,11 @@ textarea.input{resize:vertical;min-height:90px;line-height:1.55}
 .cal .dow{font-size:.72rem;font-weight:900;color:var(--ink-3);letter-spacing:.08em;padding:4px 0}
 .cal .d{height:46px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:800;font-size:.92rem;position:relative;transition:background .2s}
 .cal .d.out{opacity:.28}
-.cal .d.today{background:var(--ink);color:var(--paper)}
+.cal .d.today{background:var(--accent);color:#fff}
 .cal .d.break{background:var(--sage-soft);color:var(--sage)}
 .cal .d.has{cursor:pointer}
 .cal .d.has:hover{background:var(--paper-2)}
-.cal .d.today.has:hover{background:var(--ink)}
+.cal .d.today.has:hover{background:var(--accent)}
 .cal .dots{display:flex;gap:3px;height:6px}
 .cal .dots i{width:6px;height:6px;border-radius:50%;background:var(--c)}
 .cal .d.sel{outline:2px solid var(--accent);outline-offset:-2px}
@@ -349,19 +382,18 @@ textarea.input{resize:vertical;min-height:90px;line-height:1.55}
 /* =========================================================
    UNIT / BOOKS
    ========================================================= */
-.unit-hero{overflow:hidden;padding:clamp(24px,4vw,44px);background:linear-gradient(135deg,#1F3A47,#13252E 70%);color:#F6EEDF;border:0}
-[data-theme=dark] .unit-hero{background:linear-gradient(135deg,#1E3742,#0F1D24 70%)}
-.unit-hero h2{font-size:clamp(2rem,5vw,3.2rem);color:#fff;max-width:16ch}
-.unit-hero h2 em{color:#F2C14E}
-.unit-hero .eyebrow{color:#F2C14E}
-.unit-hero p{color:rgba(246,238,223,.82)}
-.unit-hero .deco-lines{position:absolute;right:-60px;top:-60px;width:360px;height:360px;opacity:.18;pointer-events:none}
+.unit-hero{overflow:hidden;padding:clamp(24px,4vw,44px);background:linear-gradient(135deg,var(--soft,var(--sky-soft)),var(--plum-soft) 75%);color:var(--ink);border:0}
+.unit-hero h2{font-size:clamp(2rem,5vw,3.2rem);color:var(--ink);max-width:16ch}
+.unit-hero h2 em{color:var(--accent)}
+.unit-hero .eyebrow{color:var(--c,var(--plum))}
+.unit-hero p{color:var(--ink-2)}
+.unit-hero .deco-lines{position:absolute;right:-60px;top:-60px;width:360px;height:360px;opacity:.25;pointer-events:none;color:var(--c,var(--plum))}
 .unit-hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;position:relative}
 @media (max-width:860px){.unit-hero-grid{grid-template-columns:1fr}}
 .eq{list-style:none;display:grid;gap:10px;margin-top:8px}
-.eq li{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-family:var(--f-display);font-style:italic;font-size:1.05rem}
-.progress{height:10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
-.progress>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#F2C14E,#F08A5D);width:0;transition:width 1.2s var(--ease)}
+.eq li{padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--card) 65%,transparent);border:1px solid color-mix(in srgb,var(--card) 90%,transparent);font-family:var(--f-display);font-style:italic;font-size:1.05rem}
+.progress{height:10px;border-radius:99px;background:color-mix(in srgb,var(--card) 70%,transparent);overflow:hidden}
+.progress>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--sage),var(--sky));width:0;transition:width 1.2s var(--ease)}
 .progress.light{background:var(--paper-2)}
 .progress.light>i{background:linear-gradient(90deg,var(--sage),var(--mustard))}
 
@@ -422,7 +454,7 @@ a.file:hover{border-color:var(--line-2);transform:translateX(3px)}
 .qz-dots span{width:22px;height:7px;border-radius:9px;background:var(--line-2);transition:background .3s,width .3s}
 .qz-dots span.done{background:var(--sage)}
 .qz-dots span.miss{background:var(--rose)}
-.qz-dots span.now{background:var(--ink);width:34px}
+.qz-dots span.now{background:var(--primary);width:34px}
 .qz-score{display:flex;align-items:center;gap:6px;font-weight:900;font-size:.9rem;color:var(--ink-2);white-space:nowrap}
 .qz-score .i{color:var(--accent);width:18px;height:18px}
 .qz-label{font-weight:900;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
@@ -468,7 +500,7 @@ a.file:hover{border-color:var(--line-2);transform:translateX(3px)}
 .us-slots,.us-tiles{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
 .us-slots{margin:8px 0 22px;min-height:56px}
 .us-slot{width:44px;height:52px;border-radius:12px;border:2px dashed var(--line-2);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:1.5rem;text-transform:uppercase;transition:all .2s}
-.us-slot.f{border-style:solid;border-color:var(--ink);background:var(--card)}
+.us-slot.f{border-style:solid;border-color:var(--primary);background:var(--card)}
 .us-slots.ok .us-slot{border-color:var(--good);background:color-mix(in srgb,var(--good) 15%,var(--card));color:var(--good)}
 .us-slots.no{animation:shake .4s}
 .us-tile{width:48px;height:54px;border-radius:13px;background:var(--card);border:1.5px solid var(--line-2);box-shadow:0 4px 0 var(--line-2);font-family:var(--f-display);font-weight:800;font-size:1.5rem;text-transform:uppercase;transition:transform .15s,opacity .2s}
@@ -555,8 +587,8 @@ table.rubric{width:100%;border-collapse:separate;border-spacing:6px;min-width:72
 .rubric td:first-child{background:transparent;cursor:default;font-weight:900;color:var(--ink);font-size:.95rem;width:150px}
 .rubric td:not(:first-child):hover{border-color:var(--line-2)}
 .rubric td.sel{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
-.score-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:16px 18px;border-radius:18px;background:var(--ink);color:var(--paper);flex-wrap:wrap}
-.score-bar .big-num{color:var(--paper);font-size:2.4rem}
+.score-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:16px 18px;border-radius:18px;background:var(--sage-soft);color:var(--ink);flex-wrap:wrap}
+.score-bar .big-num{color:var(--sage);font-size:2.4rem}
 .mla-list{list-style:none;display:grid;gap:8px}
 .mla-list label{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);cursor:pointer;transition:background .2s}
 .mla-list input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:7px;border:2px solid var(--line-2);flex:none;margin-top:1px;display:grid;place-items:center;transition:all .2s;cursor:pointer}
@@ -602,7 +634,7 @@ table.rubric{width:100%;border-collapse:separate;border-spacing:6px;min-width:72
 .sheet-list a b{display:block}
 .sheet-list a span{font-size:.86rem;color:var(--ink-3)}
 .sheet-list a[aria-current=page]{border-color:var(--c)}
-.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:999px;font-weight:800;font-size:.92rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .4s var(--ease);z-index:300;display:flex;gap:8px;align-items:center;max-width:90vw}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--primary);color:var(--primary-ink);padding:12px 20px;border-radius:999px;font-weight:800;font-size:.92rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .4s var(--ease);z-index:300;display:flex;gap:8px;align-items:center;max-width:90vw}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (max-width:860px){.toast{bottom:calc(var(--bn-h) + 26px + env(safe-area-inset-bottom))}}
 footer{border-top:1px solid var(--line);padding:40px 0 50px;color:var(--ink-3);font-size:.9rem}
@@ -687,6 +719,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 50px;color:var(--ink-3);f
     </a>
     <nav class="topnav" id="topnav" aria-label="Main"></nav>
     <div class="top-actions">
+      <button class="grade-chip" id="gradeChip" data-act="gradepicker" aria-label="Choose your grade"></button>
       <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg class="i"><use href="#i-moon"/></svg></button>
     </div>
   </div>
@@ -724,14 +757,13 @@ footer{border-top:1px solid var(--line);padding:40px 0 50px;color:var(--ink-3);f
 const SITE = {
   teacher: {
     name: "Mrs. Mackey",
-    course: "English 10",
-    courseFull: "English 10: Literature & Composition",
+    course: "English 9–12",
     school: "Your High School",                      // ✏️
-    room: "Room 214",                                // ✏️
+    room: "Room F110",
     year: "2026–2027",
     email: "mrs.mackey@yourschool.org",              // ✏️ your school email
     officeHours: "Tues & Thurs · 2:45–3:30 PM",       // ✏️
-    classroomCode: "Ask me in class",                // ✏️ Google Classroom code
+    classroomCode: "Ask me in class",                // ✏️ Google Classroom code(s)
     responseTime: "Within 24 hours on school days",
     photo: "",                                       // ✏️ optional: paste an image URL of yourself
     tagline: "Read widely. Write bravely. Think for yourself.",
@@ -740,8 +772,8 @@ const SITE = {
       "In our classroom, you’ll read the classics and the brand-new, argue about characters like they’re real people (they kind of are), and write in a voice that is unmistakably yours. I care far more about your growth than about perfection: drafts are supposed to be messy.",
       "Outside of school you can find me with a stack of library holds, a strong cup of tea, and strong opinions about which book adaptations got it right."
     ],
-    facts: [
-      { k: "Favorite classic", v: "The Great Gatsby (obviously)" },
+    facts: [                                          // ✏️ make these yours
+      { k: "Favorite classic", v: "The Great Gatsby" },
       { k: "Comfort read", v: "Anything with a found family" },
       { k: "Fuel of choice", v: "Chai latte, extra cinnamon" },
       { k: "Hot take", v: "The book is (almost) always better" },
@@ -755,23 +787,8 @@ const SITE = {
     text: "Winter break starts Monday, Dec 21! Rest up (and maybe read something fun). We’re back Monday, Jan 4."
   },
 
+  /* Shared by every grade */
   course: {
-    description: "English 10 is a year of big questions: Who gets to tell the story? What do we owe each other? Is the American Dream still possible? Through novels, plays, poetry, essays, and film, you’ll sharpen how you read, write, speak, and think — skills that carry into every class and every career.",
-    goals: [
-      "Read closely and analyze how authors build meaning",
-      "Write clear, confident arguments backed by evidence",
-      "Lead and join discussions with respect and courage",
-      "Research, cite sources, and format work in MLA",
-      "Grow a reading life that’s truly your own"
-    ],
-    units: [
-      { n: 1, title: "Identity & Voice", when: "Aug – Sep", status: "done" },
-      { n: 2, title: "The Gothic & the Uncanny", when: "Oct – Nov", status: "done" },
-      { n: 3, title: "The American Dream", when: "Dec – Jan", status: "now" },
-      { n: 4, title: "Power & Protest: Dystopia", when: "Feb – Mar", status: "next" },
-      { n: 5, title: "Shakespeare: Macbeth", when: "Apr", status: "next" },
-      { n: 6, title: "Writing for the Real World", when: "May – Jun", status: "next" }
-    ],
     grading: [
       { label: "Major Writing", pct: 35, color: "accent" },
       { label: "Tests & Quizzes", pct: 25, color: "sky" },
@@ -789,109 +806,533 @@ const SITE = {
     latePolicy: "Late work is accepted up to one week late for up to 80% credit. Life happens — talk to me before the deadline and we’ll make a plan."
   },
 
-  /* ---------- AGENDA ---------- */
-  weekOf: "2026-12-14",   // the Monday of the week shown
-  agenda: [
-    { title: "Chapter 7: The Plaza Showdown", items: ["Bell ringer: word of the day", "Close reading: heat imagery in Ch. 7", "Small groups: Who’s really to blame?"], hw: "Read Chapter 8 and annotate 3 key moments." },
-    { title: "Socratic Seminar", items: ["Seminar on Chapters 1–7", "Bring 3 annotated quotes + 1 open question", "Reflection exit ticket"], hw: "Finish Ch. 8 · Complete the Semicolons tutorial (Grammar tab)." },
-    { title: "Grammar + Writing Workshop", items: ["Mini-lesson: semicolons & colons", "Thesis Builder practice in the Writing Studio", "Peer feedback speed-round"], hw: "Draft a working thesis for your literary analysis essay." },
-    { title: "Chapter 9: “Boats Against the Current”", items: ["Read the final chapter aloud", "Discussion: Is Gatsby “great”?", "Theme tracker wrap-up"], hw: "Review the Gatsby study guide for tomorrow’s quiz." },
-    { title: "Book → Screen Friday", items: ["Reading quiz: Chapters 7–9", "Compare a scene: novel vs. film adaptation", "Winter break reading picks"], hw: "Enjoy break! Optional: read something from the Lit Feed." }
-  ],
-  upcoming: [
-    { date: "2026-12-21", end: "2027-01-01", title: "Winter Break", type: "break", note: "No school — rest & read!" },
-    { date: "2027-01-04", title: "Welcome back + A Raisin in the Sun, Act I", type: "event" },
-    { date: "2027-01-08", title: "Literary analysis essay — rough draft due", type: "due" },
-    { date: "2027-01-13", title: "Peer review workshop (bring printed draft)", type: "event" },
-    { date: "2027-01-15", title: "Unit 3 Test: The American Dream", type: "test" },
-    { date: "2027-01-22", title: "Final literary analysis essay due", type: "due" }
+  /* ---------- AGENDA (shared dates) ---------- */
+  weekOf: "2026-12-14",   // ✏️ the Monday of the week shown (same for every grade)
+  upcoming: [             // dates that apply to EVERY grade
+    { date: "2026-12-21", end: "2027-01-01", title: "Winter Break", type: "break", note: "No school — rest & read!" }
   ],
 
-  /* ---------- CURRENT UNIT ---------- */
-  unit: {
-    number: 3,
-    title: "The American Dream",
-    subtitle: "Glitter, Grit & Green Lights",
-    start: "2026-11-30", end: "2027-01-22",
-    summary: "Is the American Dream a promise, a myth, or something in between? This unit follows dreamers across a century — from Jay Gatsby’s glittering parties to the Younger family’s cramped Chicago apartment — and asks who gets to dream, and what it costs.",
-    questions: [
-      "What is the American Dream — and who has access to it?",
-      "Can you ever truly repeat (or escape) the past?",
-      "How do money and class shape who we become?"
-    ],
-    targets: [
-      "I can analyze how symbols develop a theme across a text.",
-      "I can trace a character’s motivations and contradictions.",
-      "I can write a thesis-driven analysis with embedded evidence.",
-      "I can compare how different authors treat the same idea."
-    ],
-    handouts: [
-      { title: "Unit 3 Overview & Calendar", type: "PDF", url: "" },              // ✏️ paste Drive links
-      { title: "Gatsby Theme Tracker", type: "PDF", url: "" },
-      { title: "Socratic Seminar Prep Sheet", type: "Doc", url: "" },
-      { title: "Literary Analysis Essay Assignment", type: "PDF", url: "" },
-      { title: "Unit 3 Test Study Guide (printable)", type: "PDF", url: "" }
-    ]
+  /* =================================================================
+     GRADE LEVELS — each grade has its own course, agenda and unit.
+     ================================================================= */
+  grades: {
+    /* ---------------------------- GRADE 9 ---------------------------- */
+    9: {
+      label: "English 9", name: "English 9: Foundations of Literature", color: "sky", glyph: "9",
+      tagline: "Heroes, journeys & the stories that started it all",
+      course: {
+        description: "English 9 is where your high-school reading life begins. We’ll explore what makes a hero, how stories have been told for thousands of years, and how to turn your own ideas into clear, confident writing.",
+        goals: ["Annotate and close-read any text", "Write a clear claim backed by evidence", "Recognize literary devices and explain their effect", "Speak up in discussions with confidence", "Find books you actually love"],
+        units: [
+          { n: 1, title: "Short Stories & Narrative Voice", when: "Aug – Sep", status: "done" },
+          { n: 2, title: "Star-Crossed: Romeo and Juliet", when: "Oct – Nov", status: "done" },
+          { n: 3, title: "Epic Journeys: The Odyssey", when: "Dec – Jan", status: "now" },
+          { n: 4, title: "Coming of Age", when: "Feb – Mar", status: "next" },
+          { n: 5, title: "Poetry & Performance", when: "Apr", status: "next" },
+          { n: 6, title: "Research & Real-World Writing", when: "May – Jun", status: "next" }
+        ]
+      },
+      agenda: [
+        { title: "Book 9: The Cyclops", items: ["Bell ringer: What makes someone clever?", "Read Book 9 together", "Track Odysseus’s choices: smart or reckless?"], hw: "Finish Book 9 and answer the 3 reflection questions." },
+        { title: "The Hero’s Journey", items: ["Mini-lesson: the 12 stages of the hero’s journey", "Map Odysseus’s journey so far", "Compare to a modern movie hero"], hw: "Complete your Hero’s Journey map." },
+        { title: "Grammar + Writing Workshop", items: ["Mini-lesson: commas that make sense", "Practice in the Grammar tab", "Write a paragraph: Is Odysseus a hero?"], hw: "Finish the Commas tutorial (Grammar tab)." },
+        { title: "Sirens, Scylla & Charybdis", items: ["Read Book 12 excerpts", "Paired poem: “Siren Song”", "Small groups: impossible choices"], hw: "Review the Odyssey study guide." },
+        { title: "Epic Friday: Book → Screen", items: ["Reading check: Books 9–12", "Compare scenes: epic poem vs. film", "Winter break reading picks"], hw: "Enjoy break! Optional: read something from the Lit Feed." }
+      ],
+      upcoming: [
+        { date: "2027-01-04", title: "Welcome back + Books 13–16: Return to Ithaca", type: "event" },
+        { date: "2027-01-08", title: "Hero’s Journey project due", type: "due" },
+        { date: "2027-01-14", title: "Unit 3 Test: The Odyssey", type: "test" },
+        { date: "2027-01-22", title: "“Modern Odyssey” narrative essay due", type: "due" }
+      ],
+      unit: {
+        number: 3, title: "Epic Journeys", subtitle: "Monsters, Gods & the Long Way Home",
+        start: "2026-11-30", end: "2027-01-22",
+        summary: "Before superheroes and blockbusters, there was Odysseus — a clever, flawed hero trying to get home after the Trojan War. This unit follows his ten-year journey past monsters, gods, and temptations, and asks what a hero really is.",
+        questions: ["What makes someone a hero — and can a hero be flawed?", "Is cleverness more powerful than strength?", "What does “home” mean, and what would you risk to get there?"],
+        targets: ["I can identify the stages of the hero’s journey in a text.", "I can analyze how a character’s choices reveal their traits.", "I can explain how epic conventions shape a story.", "I can write a narrative using vivid detail and dialogue."],
+        handouts: [
+          { title: "Unit 3 Overview & Calendar", type: "PDF", url: "" },
+          { title: "Hero’s Journey Map", type: "PDF", url: "" },
+          { title: "Odyssey Character Tracker", type: "Doc", url: "" },
+          { title: "Modern Odyssey Narrative Assignment", type: "PDF", url: "" }
+        ]
+      },
+      books: [
+        {
+          id: "odyssey", title: "The Odyssey", author: "Homer", year: "c. 700 BCE", kind: "Epic poem",
+          status: "Reading now", statusColor: "accent",
+          cover: { bg: "#3E6F8E", fg: "#FBEFD5", motif: "wave" },
+          link: "https://www.gutenberg.org/ebooks/1727", linkLabel: "Read free on Project Gutenberg", pdf: "",
+          summary: "After helping win the Trojan War, the Greek hero Odysseus spends ten years trying to sail home to Ithaca, his wife Penelope, and his son Telemachus. Along the way he outwits a Cyclops, resists the Sirens, survives Scylla and Charybdis, and angers the sea god Poseidon. Meanwhile, rude suitors fill his house, trying to marry Penelope. When Odysseus finally returns in disguise, he must prove who he is and reclaim his home.",
+          themes: ["Heroism & cleverness", "Home & loyalty", "Hospitality (xenia)", "Pride & its consequences"],
+          guide: {
+            sections: [
+              ["Characters", "user", "accent", [
+                ["Odysseus", "King of Ithaca. Brave, clever, and a master of disguise — but his pride causes trouble."],
+                ["Penelope", "His loyal, smart wife who outwits the suitors for years."],
+                ["Telemachus", "Their son, who grows from a boy into a confident young man."],
+                ["Athena", "Goddess of wisdom and Odysseus’s protector."],
+                ["Poseidon", "God of the sea, furious after Odysseus blinds his son, the Cyclops."],
+                ["Polyphemus", "The one-eyed Cyclops who traps Odysseus’s crew in his cave."]
+              ]],
+              ["Key moments", "bulb", "sage", [
+                ["The Cyclops (Book 9)", "Odysseus tricks Polyphemus by calling himself “Nobody” — then foolishly shouts his real name."],
+                ["Circe (Book 10)", "A goddess turns the crew into pigs; Odysseus resists her magic with help from Hermes."],
+                ["The Sirens (Book 12)", "Odysseus hears their song while tied to the mast; the crew plug their ears with wax."],
+                ["Scylla & Charybdis (Book 12)", "An impossible choice between two monsters — he chooses to lose six men rather than the whole ship."],
+                ["The Bow Contest (Book 21)", "Only Odysseus can string his great bow, revealing his identity."]
+              ]],
+              ["Themes", "spark", "plum", [
+                ["Cleverness over strength", "Odysseus survives by thinking, not just fighting."],
+                ["The dangers of pride", "Bragging to the Cyclops brings years of suffering."],
+                ["Loyalty & home", "Penelope, Telemachus and the faithful servants stay true."],
+                ["Hospitality", "How characters treat guests reveals who they really are."]
+              ]]
+            ],
+            quotes: [
+              ["Tell me, O muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy.", "Opening line (Butler translation)", "The invocation of the Muse is a classic epic convention."]
+            ],
+            practice: [
+              ["Is Odysseus a good leader? Give evidence for both sides.", "He is clever and brave (escaping the Cyclops), but his pride and secrecy cost his crew dearly (shouting his name, the bag of winds). Strong answers weigh both."],
+              ["Why does Homer show Penelope’s loyalty alongside Odysseus’s adventures?", "Her patience and cleverness (weaving and unweaving the shroud) mirror his. It shows heroism can be quiet endurance, not just battles."],
+              ["What lesson does the Cyclops episode teach about pride?", "Odysseus’s clever escape is ruined when he brags his real name, giving Poseidon a reason to punish him. Pride turns victory into suffering."]
+            ],
+            vocab: ["resilient", "eloquent", "incredulous"]
+          }
+        },
+        {
+          id: "siren", title: "Siren Song", author: "Margaret Atwood", year: 1974, kind: "Poem",
+          status: "Paired text", statusColor: "plum", cover: { bg: "#7A6AA8", fg: "#FDF3E4", motif: "dream" },
+          link: "", linkLabel: "Class copy from Mrs. Mackey", pdf: "",
+          summary: "Atwood retells the myth from a Siren’s point of view. She claims to be bored and trapped, and offers to tell the reader a secret only they can hear: a cry for help. By the end we realize that the plea itself is the trap — the song that works every time.",
+          themes: ["Point of view", "Persuasion & manipulation", "Retelling myths"]
+        },
+        {
+          id: "lightning", title: "The Lightning Thief", author: "Rick Riordan", year: 2005, kind: "Choice read",
+          status: "Optional choice read", statusColor: "sage", cover: { bg: "#4F8A79", fg: "#FFF7E6", motif: "sun" },
+          link: "", linkLabel: "Check out from the library", pdf: "",
+          summary: "Twelve-year-old Percy Jackson discovers he’s the son of Poseidon and sets off on a cross-country quest to prevent a war among the gods. A fun, modern hero’s journey that borrows monsters straight from The Odyssey — perfect for comparing ancient and modern heroes.",
+          themes: ["Modern hero’s journey", "Identity", "Greek mythology"]
+        }
+      ],
+      whoSaid: {
+        edition: "Romeo and Juliet", names: ["Romeo", "Juliet", "Mercutio", "Friar Laurence", "Nurse", "Tybalt"],
+        quotes: [
+          ["“But, soft! what light through yonder window breaks?”", "Romeo"],
+          ["“O Romeo, Romeo! wherefore art thou Romeo?”", "Juliet"],
+          ["“A plague o’ both your houses!”", "Mercutio"],
+          ["“Good night, good night! parting is such sweet sorrow.”", "Juliet"],
+          ["“These violent delights have violent ends.”", "Friar Laurence"],
+          ["“What’s in a name? that which we call a rose by any other name would smell as sweet.”", "Juliet"],
+          ["“Thus with a kiss I die.”", "Romeo"],
+          ["“My only love sprung from my only hate!”", "Juliet"],
+          ["“Wisely and slow; they stumble that run fast.”", "Friar Laurence"]
+        ]
+      }
+    },
+
+    /* ---------------------------- GRADE 10 ---------------------------- */
+    10: {
+      label: "English 10", name: "English 10: Literature & Composition", color: "sage", glyph: "10",
+      tagline: "Big questions, bold arguments & the American Dream",
+      course: {
+        description: "English 10 is a year of big questions: Who gets to tell the story? What do we owe each other? Is the American Dream still possible? Through novels, plays, poetry, essays, and film, you’ll sharpen how you read, write, speak, and think.",
+        goals: ["Read closely and analyze how authors build meaning", "Write clear, confident arguments backed by evidence", "Lead and join discussions with respect and courage", "Research, cite sources, and format work in MLA", "Grow a reading life that’s truly your own"],
+        units: [
+          { n: 1, title: "Identity & Voice", when: "Aug – Sep", status: "done" },
+          { n: 2, title: "The Gothic & the Uncanny", when: "Oct – Nov", status: "done" },
+          { n: 3, title: "The American Dream", when: "Dec – Jan", status: "now" },
+          { n: 4, title: "Power & Protest: Dystopia", when: "Feb – Mar", status: "next" },
+          { n: 5, title: "Shakespeare: Macbeth", when: "Apr", status: "next" },
+          { n: 6, title: "Writing for the Real World", when: "May – Jun", status: "next" }
+        ]
+      },
+      agenda: [
+        { title: "Chapter 7: The Plaza Showdown", items: ["Bell ringer: word of the day", "Close reading: heat imagery in Ch. 7", "Small groups: Who’s really to blame?"], hw: "Read Chapter 8 and annotate 3 key moments." },
+        { title: "Socratic Seminar", items: ["Seminar on Chapters 1–7", "Bring 3 annotated quotes + 1 open question", "Reflection exit ticket"], hw: "Finish Ch. 8 · Complete the Semicolons tutorial (Grammar tab)." },
+        { title: "Grammar + Writing Workshop", items: ["Mini-lesson: semicolons & colons", "Thesis Builder practice in the Writing Studio", "Peer feedback speed-round"], hw: "Draft a working thesis for your literary analysis essay." },
+        { title: "Chapter 9: “Boats Against the Current”", items: ["Read the final chapter aloud", "Discussion: Is Gatsby “great”?", "Theme tracker wrap-up"], hw: "Review the Gatsby study guide for tomorrow’s quiz." },
+        { title: "Book → Screen Friday", items: ["Reading quiz: Chapters 7–9", "Compare a scene: novel vs. film adaptation", "Winter break reading picks"], hw: "Enjoy break! Optional: read something from the Lit Feed." }
+      ],
+      upcoming: [
+        { date: "2027-01-04", title: "Welcome back + A Raisin in the Sun, Act I", type: "event" },
+        { date: "2027-01-08", title: "Literary analysis essay — rough draft due", type: "due" },
+        { date: "2027-01-13", title: "Peer review workshop (bring printed draft)", type: "event" },
+        { date: "2027-01-15", title: "Unit 3 Test: The American Dream", type: "test" },
+        { date: "2027-01-22", title: "Final literary analysis essay due", type: "due" }
+      ],
+      unit: {
+        number: 3, title: "The American Dream", subtitle: "Glitter, Grit & Green Lights",
+        start: "2026-11-30", end: "2027-01-22",
+        summary: "Is the American Dream a promise, a myth, or something in between? This unit follows dreamers across a century — from Jay Gatsby’s glittering parties to the Younger family’s cramped Chicago apartment — and asks who gets to dream, and what it costs.",
+        questions: ["What is the American Dream — and who has access to it?", "Can you ever truly repeat (or escape) the past?", "How do money and class shape who we become?"],
+        targets: ["I can analyze how symbols develop a theme across a text.", "I can trace a character’s motivations and contradictions.", "I can write a thesis-driven analysis with embedded evidence.", "I can compare how different authors treat the same idea."],
+        handouts: [
+          { title: "Unit 3 Overview & Calendar", type: "PDF", url: "" },
+          { title: "Gatsby Theme Tracker", type: "PDF", url: "" },
+          { title: "Socratic Seminar Prep Sheet", type: "Doc", url: "" },
+          { title: "Literary Analysis Essay Assignment", type: "PDF", url: "" },
+          { title: "Unit 3 Test Study Guide (printable)", type: "PDF", url: "" }
+        ]
+      },
+      books: [
+        {
+          id: "gatsby", title: "The Great Gatsby", author: "F. Scott Fitzgerald", year: 1925, kind: "Novel",
+          status: "Finishing now", statusColor: "accent",
+          cover: { bg: "#2F5D6B", fg: "#F6D58A", motif: "deco" },
+          link: "https://www.gutenberg.org/ebooks/64317", linkLabel: "Read free on Project Gutenberg", pdf: "",
+          summary: "Narrator Nick Carraway spends the summer of 1922 on Long Island next door to the mysterious millionaire Jay Gatsby, who throws dazzling parties in hopes of winning back Daisy Buchanan — the love he lost five years earlier. Beneath the champagne and jazz, Fitzgerald exposes the cracks in the American Dream: old money versus new money, illusion versus reality, and the careless people who smash things and walk away.",
+          chapters: [
+            "Nick Carraway moves to West Egg, Long Island, in 1922 to learn the bond business. He visits his cousin Daisy and her husband Tom Buchanan in wealthy East Egg and meets Jordan Baker, a professional golfer. Nick learns Tom has a mistress. That night he sees his mysterious neighbor, Gatsby, reaching toward a green light across the bay.",
+            "Tom takes Nick through the Valley of Ashes — a gray wasteland watched over by the billboard eyes of Dr. T. J. Eckleburg — to meet his mistress, Myrtle Wilson, wife of the mechanic George Wilson. At a chaotic party in a New York apartment, Tom breaks Myrtle’s nose when she repeats Daisy’s name.",
+            "Nick attends one of Gatsby’s enormous parties, where guests trade wild rumors about their host. Nick finally meets Gatsby: charming, formal, and fond of calling everyone “old sport.” Gatsby asks to speak privately with Jordan, and Nick begins spending time with her.",
+            "Gatsby drives Nick into the city, tells a polished (and suspicious) life story, and introduces Meyer Wolfsheim, the gambler who fixed the 1919 World Series. Jordan reveals that Gatsby and Daisy were in love five years earlier — and that Gatsby wants Nick to invite Daisy over for tea.",
+            "Gatsby and Daisy reunite at Nick’s cottage — awkward at first, then emotional. Gatsby gives a tour of his mansion and tosses his beautiful shirts into a pile, which makes Daisy cry. Nick senses that no real woman could ever match the dream Gatsby has built.",
+            "Nick reveals Gatsby’s past: he was born James Gatz to poor North Dakota farmers and reinvented himself under the millionaire Dan Cody. Tom and Daisy attend a party, and Daisy is unimpressed. Gatsby insists he can repeat the past.",
+            "On the hottest day of summer, the group goes to the Plaza Hotel, where Tom confronts Gatsby and exposes his bootlegging. Daisy can’t say she never loved Tom. Driving home in Gatsby’s car, Daisy strikes and kills Myrtle.",
+            "Gatsby waits all night outside Daisy’s house and tells Nick the full story of their romance. A grief-stricken George Wilson, believing Gatsby was the driver, shoots Gatsby in his pool and then himself.",
+            "Almost no one attends Gatsby’s funeral; his father arrives, proud of his son’s success. Nick ends things with Jordan, learns Tom told Wilson where to find Gatsby, and returns to the Midwest, reflecting on the green light and how we “beat on, boats against the current.”"
+          ],
+          guide: {
+            sections: [
+              ["Characters", "user", "accent", [
+                ["Nick Carraway", "Our narrator from the Midwest. Claims he’s non-judgmental — but is he reliable?"],
+                ["Jay Gatsby", "Mysterious self-made millionaire (born James Gatz) chasing Daisy and the past."],
+                ["Daisy Buchanan", "Nick’s cousin; charming, wealthy, and ultimately unwilling to leave her safe world."],
+                ["Tom Buchanan", "Daisy’s husband. Old money, arrogant, racist, and hypocritical."],
+                ["Jordan Baker", "Daisy’s friend, a pro golfer, cool and dishonest."],
+                ["Myrtle Wilson", "Tom’s mistress, desperate to escape the Valley of Ashes."],
+                ["George Wilson", "Myrtle’s exhausted husband, a mechanic. Driven to violence by grief."]
+              ]],
+              ["Symbols", "bulb", "sage", [
+                ["The green light", "Gatsby’s longing for Daisy — and the larger, always-out-of-reach American Dream."],
+                ["The Valley of Ashes", "The gray, forgotten cost of the wealthy’s lifestyle; moral and social decay."],
+                ["Eyes of Dr. T. J. Eckleburg", "A faded billboard that seems to watch everything — a stand-in for God or lost moral judgment."],
+                ["Gatsby’s mansion & shirts", "Wealth performed for an audience; Gatsby’s reinvention made visible."],
+                ["Colors (gold, white, yellow)", "Gold = wealth; white = an illusion of purity (Daisy); yellow = fake or corrupted gold."]
+              ]],
+              ["Themes", "spark", "plum", [
+                ["The corrupted American Dream", "Hard work and hope get twisted into a chase for money and status."],
+                ["Past vs. present", "Gatsby believes he can recreate 1917. The novel argues you can’t."],
+                ["Old money vs. new money", "East Egg looks down on West Egg no matter how rich it becomes."],
+                ["Illusion vs. reality", "Gatsby’s identity, Daisy’s image, and the parties are all performances."],
+                ["Carelessness of the wealthy", "Tom and Daisy “smash up things” and let others pay the price."]
+              ]]
+            ],
+            quotes: [
+              ["I hope she’ll be a fool — that’s the best thing a girl can be in this world, a beautiful little fool.", "Daisy, Ch. 1", "Reveals Daisy’s cynicism about the limited roles available to women."],
+              ["Can’t repeat the past? Why of course you can!", "Gatsby, Ch. 6", "Gatsby’s fatal flaw in one line: he refuses to let the past go."],
+              ["Her voice is full of money.", "Gatsby, Ch. 7", "Daisy and wealth are inseparable in Gatsby’s dream."],
+              ["They were careless people, Tom and Daisy — they smashed up things and creatures and then retreated back into their money.", "Nick, Ch. 9", "Nick’s final judgment on the rich and their lack of accountability."],
+              ["So we beat on, boats against the current, borne back ceaselessly into the past.", "Nick, Ch. 9", "The closing image: we keep striving forward while the past pulls us back."]
+            ],
+            practice: [
+              ["Why does Fitzgerald choose Nick, an outsider, as narrator?", "Nick is close enough to see everything but distant enough to judge. His Midwestern view lets readers question East Coast wealth — though his bias toward Gatsby makes him not fully reliable."],
+              ["How does the green light’s meaning change by the end of the novel?", "At first it represents Gatsby’s hope and Daisy. After their reunion, its “colossal significance” vanishes. By the end it expands into a symbol of everyone’s unreachable dreams."],
+              ["Who is most responsible for Gatsby’s death? Defend your answer.", "Strong answers can argue Tom (who directed Wilson), Daisy (who drove and stayed silent), Wilson (who fired the gun), or Gatsby himself (whose obsession put him there). The key: specific textual evidence."],
+              ["Is Gatsby “great”? Consider both sides.", "He’s great in his hope, loyalty, and capacity to dream; not great in his dishonesty, criminal wealth, and obsession. The title may be sincere, ironic — or both."]
+            ],
+            vocab: ["ostentatious", "ephemeral", "nostalgia", "disillusioned", "juxtaposition", "incredulous"]
+          }
+        },
+        {
+          id: "raisin", title: "A Raisin in the Sun", author: "Lorraine Hansberry", year: 1959, kind: "Play",
+          status: "Up next · Jan", statusColor: "sky", cover: { bg: "#E2A65A", fg: "#3A2A1A", motif: "sun" },
+          link: "", linkLabel: "Class copy / PDF from Mrs. Mackey", pdf: "",
+          summary: "In 1950s South Side Chicago, the Younger family waits for a $10,000 life-insurance check after the father’s death. Mama dreams of a house with a garden, Walter Lee dreams of investing in a liquor store, and Beneatha dreams of becoming a doctor. When Mama buys a home in the all-white neighborhood of Clybourne Park, a representative offers to pay the family not to move — and after Walter loses much of the money to a dishonest partner, he must decide what kind of man he wants to be. The title comes from Langston Hughes’s poem “Harlem.”",
+          themes: ["Deferred dreams", "Family & pride", "Housing discrimination", "Identity & heritage"]
+        },
+        {
+          id: "harlem", title: "Harlem", author: "Langston Hughes", year: 1951, kind: "Poem",
+          status: "Paired text", statusColor: "plum", cover: { bg: "#7A6AA8", fg: "#FCEBC4", motif: "dream" },
+          link: "https://www.poetryfoundation.org/poems/46548/harlem", linkLabel: "Read at Poetry Foundation", pdf: "",
+          summary: "Hughes asks one unforgettable question — “What happens to a dream deferred?” — and answers with a series of vivid images: does it dry up “like a raisin in the sun,” fester like a sore, or sag like a heavy load? The poem ends with a final, explosive possibility. Only eleven lines long, it captures the frustration of dreams postponed by injustice.",
+          themes: ["Deferred dreams", "Frustration & injustice", "Imagery & simile"]
+        },
+        {
+          id: "tongue", title: "Mother Tongue", author: "Amy Tan", year: 1990, kind: "Essay",
+          status: "Paired text", statusColor: "sage", cover: { bg: "#5E9482", fg: "#FBF1DC", motif: "tongue" },
+          link: "", linkLabel: "PDF from Mrs. Mackey", pdf: "",
+          summary: "Novelist Amy Tan reflects on the “different Englishes” she uses — especially the English she speaks with her mother, an immigrant from China whose speech others judge as “broken” or “limited.” Tan explores how language shapes how people are perceived and treated, and how embracing her mother’s voice helped her find her own as a writer.",
+          themes: ["Language & identity", "Perception & prejudice", "Immigrant experience"]
+        }
+      ],
+      whoSaid: {
+        edition: "The Great Gatsby", names: ["Nick", "Gatsby", "Daisy", "Tom", "Jordan", "George Wilson", "Myrtle"],
+        quotes: [
+          ["“I hope she’ll be a fool — that’s the best thing a girl can be in this world, a beautiful little fool.”", "Daisy"],
+          ["“Can’t repeat the past? Why of course you can!”", "Gatsby"],
+          ["“Her voice is full of money.”", "Gatsby"],
+          ["“They’re a rotten crowd. You’re worth the whole damn bunch put together.”", "Nick"],
+          ["“Civilization’s going to pieces.”", "Tom"],
+          ["“I like large parties. They’re so intimate. At small parties there isn’t any privacy.”", "Jordan"],
+          ["“God sees everything.”", "George Wilson"],
+          ["“I’m p-paralyzed with happiness.”", "Daisy"],
+          ["“I’m going to fix everything just the way it was before.”", "Gatsby"]
+        ]
+      }
+    },
+
+    /* ---------------------------- GRADE 11 ---------------------------- */
+    11: {
+      label: "English 11", name: "English 11: American Literature", color: "plum", glyph: "11",
+      tagline: "American voices, from Puritans to protest",
+      course: {
+        description: "English 11 travels through American literature — from Puritan sermons to modern poetry — to ask how a nation tells its story, who gets left out, and how writers have pushed back. You’ll also sharpen the research and rhetorical skills you need for college and beyond.",
+        goals: ["Analyze rhetoric: how writers persuade", "Trace big ideas across American history", "Write a researched argument with credible sources", "Compare texts across time periods", "Develop a confident, college-ready voice"],
+        units: [
+          { n: 1, title: "Foundations: Who Tells America’s Story?", when: "Aug – Sep", status: "done" },
+          { n: 2, title: "Romanticism & the Dark Side", when: "Oct – Nov", status: "done" },
+          { n: 3, title: "Fear & Hysteria: The Crucible", when: "Dec – Jan", status: "now" },
+          { n: 4, title: "Voices of the Harlem Renaissance", when: "Feb – Mar", status: "next" },
+          { n: 5, title: "Modern American Novel", when: "Apr", status: "next" },
+          { n: 6, title: "The Research Argument", when: "May – Jun", status: "next" }
+        ]
+      },
+      agenda: [
+        { title: "Act III: The Courtroom", items: ["Bell ringer: Have you ever been falsely accused?", "Read Act III in roles", "Track: who holds power in the courtroom?"], hw: "Finish Act III and complete the power chart." },
+        { title: "Rhetoric of Fear", items: ["Mini-lesson: ethos, pathos, logos", "Excerpt: “Sinners in the Hands of an Angry God”", "Annotate persuasive techniques"], hw: "Find one modern example of fear-based rhetoric (ad, post, speech)." },
+        { title: "Grammar + Writing Workshop", items: ["Mini-lesson: active vs. passive voice", "Thesis Builder practice", "Peer feedback speed-round"], hw: "Draft a thesis: What does The Crucible say about fear?" },
+        { title: "Act IV: “Because It Is My Name!”", items: ["Read Act IV", "Discussion: Is Proctor a hero?", "Connect to the McCarthy era"], hw: "Review The Crucible study guide." },
+        { title: "Stage → Screen Friday", items: ["Reading quiz: Acts III–IV", "Compare a scene: script vs. performance", "Winter break reading picks"], hw: "Enjoy break! Optional: read something from the Lit Feed." }
+      ],
+      upcoming: [
+        { date: "2027-01-04", title: "Welcome back + McCarthyism primary sources", type: "event" },
+        { date: "2027-01-08", title: "Rhetorical analysis essay — draft due", type: "due" },
+        { date: "2027-01-14", title: "Unit 3 Test: The Crucible", type: "test" },
+        { date: "2027-01-22", title: "Final rhetorical analysis essay due", type: "due" }
+      ],
+      unit: {
+        number: 3, title: "Fear & Hysteria", subtitle: "Witch Hunts, Then & Now",
+        start: "2026-11-30", end: "2027-01-22",
+        summary: "In 1692 Salem, a handful of accusations spiraled into a deadly panic. In 1953, Arthur Miller used that story to hold a mirror up to the McCarthy-era hunt for communists. This unit asks how fear spreads, who benefits from it, and what it costs to tell the truth.",
+        questions: ["How does fear spread through a community?", "What is the cost of integrity when lying would save you?", "Where do we see “witch hunts” today?"],
+        targets: ["I can analyze how a playwright develops conflict and character.", "I can identify ethos, pathos, and logos in persuasive texts.", "I can connect a literary work to its historical context.", "I can write a rhetorical analysis with embedded evidence."],
+        handouts: [
+          { title: "Unit 3 Overview & Calendar", type: "PDF", url: "" },
+          { title: "Crucible Character Web", type: "PDF", url: "" },
+          { title: "Rhetorical Analysis (SOAPSTone) Organizer", type: "Doc", url: "" },
+          { title: "Rhetorical Analysis Essay Assignment", type: "PDF", url: "" }
+        ]
+      },
+      books: [
+        {
+          id: "crucible", title: "The Crucible", author: "Arthur Miller", year: 1953, kind: "Play",
+          status: "Finishing now", statusColor: "accent",
+          cover: { bg: "#8A5A6E", fg: "#FCEBD9", motif: "flame" },
+          link: "", linkLabel: "Class copy from Mrs. Mackey", pdf: "",
+          summary: "In Puritan Salem, Massachusetts, in 1692, a group of girls caught dancing in the woods begins accusing townspeople of witchcraft. Abigail Williams, who had an affair with the farmer John Proctor, uses the panic to target his wife, Elizabeth. As the court hangs anyone who won’t confess, Proctor must decide whether to save his life with a lie or die with his name intact. Miller wrote the play as an allegory for the McCarthy hearings of the 1950s.",
+          themes: ["Mass hysteria", "Integrity & reputation", "Power & authority", "Guilt & redemption"],
+          guide: {
+            sections: [
+              ["Characters", "user", "accent", [
+                ["John Proctor", "A blunt, independent farmer haunted by his affair with Abigail."],
+                ["Abigail Williams", "Reverend Parris’s niece; manipulative ringleader of the accusers."],
+                ["Elizabeth Proctor", "John’s honest, reserved wife, falsely accused by Abigail."],
+                ["Reverend Hale", "A witchcraft “expert” who begins confident and ends horrified."],
+                ["Deputy Governor Danforth", "The judge who cares more about the court’s authority than the truth."],
+                ["Reverend Parris", "Salem’s minister, obsessed with his reputation."],
+                ["Mary Warren", "The Proctors’ servant, torn between the truth and the girls."]
+              ]],
+              ["Symbols & context", "bulb", "sage", [
+                ["The crucible", "A container heated to extreme temperatures — like Salem, where people are tested under pressure."],
+                ["The poppet", "Mary’s doll becomes “evidence” against Elizabeth — how innocent things get twisted."],
+                ["Proctor’s name", "His reputation and integrity; what he refuses to give up."],
+                ["McCarthyism", "In the 1950s, Senator Joseph McCarthy led hearings accusing Americans of communism; Miller was called to testify."]
+              ]],
+              ["Themes", "spark", "plum", [
+                ["Hysteria", "Fear overrides logic; accusations become a weapon."],
+                ["Reputation vs. integrity", "Characters protect their names in very different ways."],
+                ["Authority", "Leaders refuse to admit mistakes to preserve their power."],
+                ["Redemption", "Proctor finds goodness by refusing to lie."]
+              ]]
+            ],
+            quotes: [
+              ["Because it is my name! Because I cannot have another in my life!", "Proctor, Act IV", "Proctor chooses integrity over survival."],
+              ["A person is either with this court or he must be counted against it, there be no road between.", "Danforth, Act III", "Shows the court’s all-or-nothing logic — a hallmark of witch hunts."],
+              ["Theology, sir, is a fortress; no crack in a fortress may be accounted small.", "Hale, Act II", "Hale’s early rigid thinking, which he later regrets."],
+              ["I speak my own sins; I cannot judge another.", "Proctor, Act IV", "Proctor refuses to name others to save himself."]
+            ],
+            practice: [
+              ["Why is Abigail able to gain so much power?", "The court believes the girls, fear makes questioning them dangerous, and Abigail exploits Puritan beliefs and her own victim status."],
+              ["How does Reverend Hale change across the play?", "He arrives proud of his expertise, grows doubtful during the trials, and ends urging prisoners to lie to save their lives — a complete reversal."],
+              ["How is The Crucible an allegory for McCarthyism?", "Both involve public accusations, pressure to name others, guilt by association, and authorities who won’t admit error."]
+            ],
+            vocab: ["incredulous", "ambivalent", "resilient"]
+          }
+        },
+        {
+          id: "sinners", title: "Sinners in the Hands of an Angry God", author: "Jonathan Edwards", year: 1741, kind: "Sermon",
+          status: "Paired text", statusColor: "plum", cover: { bg: "#5C6E91", fg: "#FBEFD9", motif: "flame" },
+          link: "", linkLabel: "Excerpt from Mrs. Mackey", pdf: "",
+          summary: "Puritan preacher Jonathan Edwards delivered this famous sermon during the Great Awakening. Using terrifying imagery — including a sinner dangling like a spider over a fire — he warns listeners that only God’s mercy keeps them from destruction. It’s a masterclass in fear-based persuasion (pathos).",
+          themes: ["Fear as persuasion", "Puritan beliefs", "Imagery & metaphor"]
+        },
+        {
+          id: "goodman", title: "Young Goodman Brown", author: "Nathaniel Hawthorne", year: 1835, kind: "Short story",
+          status: "Review text", statusColor: "sage", cover: { bg: "#4F7D6A", fg: "#FFF4E0", motif: "dream" },
+          link: "", linkLabel: "Copy from Mrs. Mackey", pdf: "",
+          summary: "A young Puritan man leaves his wife, Faith, for a mysterious night journey into the forest, where he discovers — or dreams — that the town’s most respected people are worshipping the devil. He returns home suspicious and gloomy for the rest of his life. A dark look at hidden sin and lost faith.",
+          themes: ["Hidden sin", "Faith & doubt", "Appearance vs. reality"]
+        }
+      ],
+      whoSaid: {
+        edition: "The Crucible", names: ["John Proctor", "Abigail", "Danforth", "Reverend Hale", "Elizabeth", "Parris"],
+        quotes: [
+          ["“Because it is my name! Because I cannot have another in my life!”", "John Proctor"],
+          ["“A person is either with this court or he must be counted against it, there be no road between.”", "Danforth"],
+          ["“Theology, sir, is a fortress; no crack in a fortress may be accounted small.”", "Reverend Hale"],
+          ["“I speak my own sins; I cannot judge another.”", "John Proctor"],
+          ["“He have his goodness now. God forbid I take it from him!”", "Elizabeth"],
+          ["“Let either of you breathe a word, or the edge of a word, about the other things, and I will come to you in the black of some terrible night…”", "Abigail"],
+          ["“Postponement now speaks a floundering on my part.”", "Danforth"]
+        ]
+      }
+    },
+
+    /* ---------------------------- GRADE 12 ---------------------------- */
+    12: {
+      label: "English 12", name: "English 12: British Literature & Composition", color: "rose", glyph: "12",
+      tagline: "Monsters, makers & the writing you’ll take to college",
+      course: {
+        description: "English 12 is your launch pad. We’ll travel through British literature — from Beowulf to Shakespeare to modern fiction — while building the writing, research, and speaking skills you’ll use in college, careers, and life after graduation.",
+        goals: ["Analyze complex texts across literary periods", "Write polished, college-level essays", "Craft a personal statement that sounds like you", "Present ideas confidently to an audience", "Think critically about technology, power & ethics"],
+        units: [
+          { n: 1, title: "Heroes & Monsters: Beowulf", when: "Aug – Sep", status: "done" },
+          { n: 2, title: "College Essay Workshop", when: "Oct – Nov", status: "done" },
+          { n: 3, title: "Monsters & Makers: Frankenstein", when: "Dec – Jan", status: "now" },
+          { n: 4, title: "Shakespeare: Hamlet", when: "Feb – Mar", status: "next" },
+          { n: 5, title: "Modern & Global Voices", when: "Apr", status: "next" },
+          { n: 6, title: "Senior Capstone", when: "May", status: "next" }
+        ]
+      },
+      agenda: [
+        { title: "Chapters 11–16: The Creature’s Story", items: ["Bell ringer: Are monsters born or made?", "Close reading: the creature learns language", "Small groups: nature vs. nurture evidence"], hw: "Read Chapters 17–20." },
+        { title: "Socratic Seminar", items: ["Seminar: Who is the real monster?", "Bring 3 annotated quotes + 1 open question", "Reflection exit ticket"], hw: "Complete the Active vs. Passive tutorial (Grammar tab)." },
+        { title: "Writing Workshop: Thesis & Evidence", items: ["Mini-lesson: arguable theses", "Thesis Builder practice", "Quote Sandwich drills"], hw: "Draft a thesis for your Frankenstein essay." },
+        { title: "AI, Ethics & Frankenstein", items: ["Read a current article on AI ethics", "Discussion: modern “Prometheus” technologies", "Paired novel preview: Klara and the Sun"], hw: "Review the Frankenstein study guide." },
+        { title: "Book → Screen Friday", items: ["Reading quiz: Chapters 11–20", "Compare a scene: novel vs. film adaptation", "Winter break reading picks"], hw: "Enjoy break! Optional: read something from the Lit Feed." }
+      ],
+      upcoming: [
+        { date: "2027-01-04", title: "Welcome back + Frankenstein, Chapters 21–24", type: "event" },
+        { date: "2027-01-08", title: "Frankenstein essay — rough draft due", type: "due" },
+        { date: "2027-01-15", title: "Unit 3 Test: Frankenstein", type: "test" },
+        { date: "2027-01-22", title: "Final essay due", type: "due" }
+      ],
+      unit: {
+        number: 3, title: "Monsters & Makers", subtitle: "Science, Ambition & What Makes Us Human",
+        start: "2026-11-30", end: "2027-01-22",
+        summary: "Mary Shelley wrote Frankenstein when she was just eighteen — and invented science fiction in the process. Two centuries later, as we debate AI and genetic engineering, her questions feel brand-new: What do creators owe their creations? Who is the real monster?",
+        questions: ["Are monsters born, or made?", "What responsibilities come with creating something new?", "What makes someone (or something) human?"],
+        targets: ["I can analyze how frame narratives shape meaning.", "I can trace how a character’s identity is shaped by society.", "I can connect a classic text to modern ethical debates.", "I can write a sophisticated, evidence-based argument."],
+        handouts: [
+          { title: "Unit 3 Overview & Calendar", type: "PDF", url: "" },
+          { title: "Frankenstein Reading Guide", type: "PDF", url: "" },
+          { title: "Socratic Seminar Prep Sheet", type: "Doc", url: "" },
+          { title: "Frankenstein Essay Assignment", type: "PDF", url: "" }
+        ]
+      },
+      books: [
+        {
+          id: "frankenstein", title: "Frankenstein", author: "Mary Shelley", year: 1818, kind: "Novel",
+          status: "Reading now", statusColor: "accent",
+          cover: { bg: "#56707F", fg: "#E9F2D8", motif: "bolt" },
+          link: "https://www.gutenberg.org/ebooks/84", linkLabel: "Read free on Project Gutenberg", pdf: "",
+          summary: "Arctic explorer Robert Walton rescues a dying man, Victor Frankenstein, who tells his story: obsessed with discovering the secret of life, Victor built and animated a creature — then fled in horror. Abandoned and rejected by everyone it meets, the creature teaches itself to read, longs for companionship, and turns to revenge against its maker. Creator and creation pursue each other to the ends of the earth.",
+          themes: ["Dangerous ambition", "Creator & responsibility", "Isolation & rejection", "Nature vs. nurture"],
+          guide: {
+            sections: [
+              ["Characters", "user", "accent", [
+                ["Victor Frankenstein", "A brilliant, obsessive scientist who creates life and abandons it."],
+                ["The Creature", "Victor’s creation: intelligent, sensitive, and turned violent by rejection."],
+                ["Robert Walton", "An ambitious explorer whose letters frame the story — and who mirrors Victor."],
+                ["Elizabeth Lavenza", "Victor’s adopted sister and fiancée."],
+                ["Henry Clerval", "Victor’s loyal, warm-hearted friend."],
+                ["The De Lacey family", "Cottagers the creature secretly watches and learns from."]
+              ]],
+              ["Symbols & structure", "bulb", "sage", [
+                ["Frame narrative", "Walton’s letters → Victor’s story → the Creature’s story: three nested narrators."],
+                ["Fire", "Both gift and danger — like knowledge itself (a nod to the myth of Prometheus)."],
+                ["Light", "Discovery and enlightenment — but also exposure and destruction."],
+                ["The Arctic", "Isolation and the cold limits of ambition."]
+              ]],
+              ["Themes", "spark", "plum", [
+                ["Dangerous knowledge", "Ambition without responsibility leads to destruction."],
+                ["Monstrosity", "Is the true monster the creature, or the creator who abandoned him?"],
+                ["Isolation", "Every major character ends up alone."],
+                ["Nature vs. nurture", "The creature begins kind; cruelty makes him violent."]
+              ]]
+            ],
+            quotes: [
+              ["Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge.", "Victor, Ch. 4", "Victor warns Walton — the novel’s central caution about ambition."],
+              ["I was benevolent and good; misery made me a fiend.", "The Creature, Ch. 10", "A key nature-vs.-nurture argument."],
+              ["Beware; for I am fearless, and therefore powerful.", "The Creature, Ch. 20", "The power balance between creator and creation shifts."],
+              ["You are my creator, but I am your master; obey!", "The Creature, Ch. 20", "The creature reverses the roles of master and servant."]
+            ],
+            practice: [
+              ["Who is the real monster: Victor or the creature?", "Strong answers argue either side with evidence — Victor’s abandonment and selfishness vs. the creature’s murders — or argue both share responsibility."],
+              ["Why does Shelley use three narrators?", "The frame structure lets readers hear multiple perspectives, question each narrator’s reliability, and see Walton learn from Victor’s mistakes."],
+              ["How does Frankenstein speak to modern debates about AI or genetic engineering?", "It asks what creators owe their creations and warns against innovation without ethics or foresight."]
+            ],
+            vocab: ["benevolent", "meticulous", "resilient"]
+          }
+        },
+        {
+          id: "ozymandias", title: "Ozymandias", author: "Percy Bysshe Shelley", year: 1818, kind: "Poem",
+          status: "Paired text", statusColor: "plum", cover: { bg: "#C2956A", fg: "#3A2A1C", motif: "sun" },
+          link: "https://www.poetryfoundation.org/poems/46565/ozymandias", linkLabel: "Read at Poetry Foundation", pdf: "",
+          summary: "A traveler describes a shattered statue in the desert. Its pedestal boasts, “Look on my Works, ye Mighty, and despair!” — but nothing remains around it except endless sand. Written by Mary Shelley’s husband, this sonnet mocks human arrogance and the idea that power lasts forever.",
+          themes: ["Pride & ambition", "Time & decay", "Irony"]
+        },
+        {
+          id: "klara", title: "Klara and the Sun", author: "Kazuo Ishiguro", year: 2021, kind: "Choice read",
+          status: "Optional choice read", statusColor: "sage", cover: { bg: "#E3B65E", fg: "#3A2C18", motif: "sun" },
+          link: "", linkLabel: "Check out from the library", pdf: "",
+          summary: "Klara, an “Artificial Friend” robot, is chosen to be the companion of a sick teenage girl. Told entirely through Klara’s observant, hopeful eyes, the novel asks what it means to love, and whether a created being can understand the human heart — a perfect modern partner to Frankenstein. By the Nobel Prize–winning author.",
+          themes: ["Artificial intelligence", "Love & loneliness", "What makes us human"]
+        }
+      ],
+      whoSaid: {
+        edition: "Frankenstein", names: ["The Creature", "Victor", "Robert Walton", "Elizabeth", "Clerval"],
+        quotes: [
+          ["“Beware; for I am fearless, and therefore powerful.”", "The Creature"],
+          ["“I was benevolent and good; misery made me a fiend.”", "The Creature"],
+          ["“You are my creator, but I am your master; obey!”", "The Creature"],
+          ["“I shall be with you on your wedding-night.”", "The Creature"],
+          ["“If I cannot inspire love, I will cause fear!”", "The Creature"],
+          ["“Learn from me… how dangerous is the acquirement of knowledge.”", "Victor"],
+          ["“The beauty of the dream vanished, and breathless horror and disgust filled my heart.”", "Victor"],
+          ["“I shall certainly find no friend on the wide ocean.”", "Robert Walton"]
+        ]
+      }
+    }
   },
 
-  books: [
-    {
-      id: "gatsby", title: "The Great Gatsby", author: "F. Scott Fitzgerald", year: 1925, kind: "Novel",
-      status: "Finishing now", statusColor: "accent",
-      cover: { bg: "#13303D", fg: "#F2C14E", motif: "deco" },
-      link: "https://www.gutenberg.org/ebooks/64317", linkLabel: "Read free on Project Gutenberg",
-      pdf: "",
-      summary: "Narrator Nick Carraway spends the summer of 1922 on Long Island next door to the mysterious millionaire Jay Gatsby, who throws dazzling parties in hopes of winning back Daisy Buchanan — the love he lost five years earlier. Beneath the champagne and jazz, Fitzgerald exposes the cracks in the American Dream: old money versus new money, illusion versus reality, and the careless people who smash things and walk away.",
-      chapters: [
-        "Nick Carraway moves to West Egg, Long Island, in 1922 to learn the bond business. He visits his cousin Daisy and her husband Tom Buchanan in wealthy East Egg and meets Jordan Baker, a professional golfer. Nick learns Tom has a mistress. That night he sees his mysterious neighbor, Gatsby, reaching toward a green light across the bay.",
-        "Tom takes Nick through the Valley of Ashes — a gray wasteland watched over by the billboard eyes of Dr. T. J. Eckleburg — to meet his mistress, Myrtle Wilson, wife of the mechanic George Wilson. At a chaotic party in a New York apartment, Tom breaks Myrtle’s nose when she repeats Daisy’s name.",
-        "Nick attends one of Gatsby’s enormous parties, where guests trade wild rumors about their host. Nick finally meets Gatsby: charming, formal, and fond of calling everyone “old sport.” Gatsby asks to speak privately with Jordan, and Nick begins spending time with her.",
-        "Gatsby drives Nick into the city, tells a polished (and suspicious) life story, and introduces Meyer Wolfsheim, the gambler who fixed the 1919 World Series. Jordan reveals that Gatsby and Daisy were in love five years earlier — and that Gatsby wants Nick to invite Daisy over for tea.",
-        "Gatsby and Daisy reunite at Nick’s cottage — awkward at first, then emotional. Gatsby gives a tour of his mansion and tosses his beautiful shirts into a pile, which makes Daisy cry. Nick senses that no real woman could ever match the dream Gatsby has built.",
-        "Nick reveals Gatsby’s past: he was born James Gatz to poor North Dakota farmers and reinvented himself under the millionaire Dan Cody. Tom and Daisy attend a party, and Daisy is unimpressed. Gatsby insists he can repeat the past.",
-        "On the hottest day of summer, the group goes to the Plaza Hotel, where Tom confronts Gatsby and exposes his bootlegging. Daisy can’t say she never loved Tom. Driving home in Gatsby’s car, Daisy strikes and kills Myrtle.",
-        "Gatsby waits all night outside Daisy’s house and tells Nick the full story of their romance. A grief-stricken George Wilson, believing Gatsby was the driver, shoots Gatsby in his pool and then himself.",
-        "Almost no one attends Gatsby’s funeral; his father arrives, proud of his son’s success. Nick ends things with Jordan, learns Tom told Wilson where to find Gatsby, and returns to the Midwest, reflecting on the green light and how we “beat on, boats against the current.”"
-      ],
-      guide: true
-    },
-    {
-      id: "raisin", title: "A Raisin in the Sun", author: "Lorraine Hansberry", year: 1959, kind: "Play",
-      status: "Up next · Jan", statusColor: "sky",
-      cover: { bg: "#E8A33D", fg: "#2A1A0C", motif: "sun" },
-      link: "", linkLabel: "Class copy / PDF from Mrs. Mackey",
-      pdf: "",   // ✏️
-      summary: "In 1950s South Side Chicago, the Younger family waits for a $10,000 life-insurance check after the father’s death. Mama dreams of a house with a garden, Walter Lee dreams of investing in a liquor store, and Beneatha dreams of becoming a doctor. When Mama buys a home in the all-white neighborhood of Clybourne Park, a representative offers to pay the family not to move — and after Walter loses much of the money to a dishonest partner, he must decide what kind of man he wants to be. The title comes from Langston Hughes’s poem “Harlem.”",
-      themes: ["Deferred dreams", "Family & pride", "Housing discrimination", "Identity & heritage"]
-    },
-    {
-      id: "harlem", title: "Harlem", author: "Langston Hughes", year: 1951, kind: "Poem",
-      status: "Paired text", statusColor: "plum",
-      cover: { bg: "#5B3A63", fg: "#FCE7B6", motif: "dream" },
-      link: "https://www.poetryfoundation.org/poems/46548/harlem", linkLabel: "Read at Poetry Foundation",
-      pdf: "",
-      summary: "Hughes asks one unforgettable question — “What happens to a dream deferred?” — and answers with a series of vivid images: does it dry up “like a raisin in the sun,” fester like a sore, or sag like a heavy load? The poem ends with a final, explosive possibility. Only eleven lines long, it captures the frustration of dreams postponed by injustice.",
-      themes: ["Deferred dreams", "Frustration & injustice", "Imagery & simile"]
-    },
-    {
-      id: "tongue", title: "Mother Tongue", author: "Amy Tan", year: 1990, kind: "Essay",
-      status: "Paired text", statusColor: "sage",
-      cover: { bg: "#2E5E4E", fg: "#F7EBD3", motif: "tongue" },
-      link: "", linkLabel: "PDF from Mrs. Mackey",
-      pdf: "",   // ✏️
-      summary: "Novelist Amy Tan reflects on the “different Englishes” she uses — especially the English she speaks with her mother, an immigrant from China whose speech others judge as “broken” or “limited.” Tan explores how language shapes how people are perceived and treated, and how embracing her mother’s voice helped her find her own as a writer.",
-      themes: ["Language & identity", "Perception & prejudice", "Immigrant experience"]
-    }
-  ],
-
-  /* ---------- THE LIT FEED (keep this fresh!) ---------- */
+  /* =================================================================
+     THE LIT FEED — trending picks. The site shows 6 at a time and
+     AUTOMATICALLY rotates to a new set every Monday.
+     • art: film | book | words | trophy | pen | stage | music | globe | heart | robot
+     • img: optional — paste a picture URL to show a photo instead of the illustration
+     • pin: true keeps an item showing every week
+     ================================================================= */
   feed: [
-    { tag: "Book → Screen", color: "sky", icon: "film", title: "The Odyssey goes blockbuster", text: "Christopher Nolan’s 2026 epic brought Homer’s 2,700-year-old adventure to the big screen. Try reading Book 9 (the Cyclops!) and compare." },
-    { tag: "Book → Screen", color: "accent", icon: "film", title: "Sunrise on the Reaping", text: "Suzanne Collins’s Haymitch prequel hit theaters this fall. Debate: does a prequel make a villain — or a mentor — more sympathetic?" },
-    { tag: "Classics are trending", color: "plum", icon: "heart", title: "Wuthering Heights is back", text: "After the 2026 film, BookTok rediscovered Emily Brontë’s stormy 1847 novel. Is Heathcliff romantic — or a warning sign? Bring receipts." },
-    { tag: "Word nerds", color: "mustard", icon: "spark", title: "“6-7” was a Word of the Year", text: "Dictionary.com picked “6-7” for 2025; Cambridge chose “parasocial.” Discuss: does a word need a definition to carry meaning?" },
-    { tag: "Challenge", color: "sage", icon: "trophy", title: "Read-It-Before-You-Stream-It", text: "Finish a book before its adaptation and write a 1-paragraph “which was better?” review for an independent reading bonus." },
-    { tag: "Write club", color: "rose", icon: "pen", title: "Six-word memoirs", text: "Tell your life story in exactly six words. Best ones go on the classroom wall. (Example: “Read the book. Then the sequel.”)" }
+    { tag: "Book → Screen", color: "sky", art: "film", title: "The Odyssey goes blockbuster", text: "Christopher Nolan’s 2026 epic brought Homer’s 2,700-year-old adventure to the big screen. Read Book 9 (the Cyclops!) and compare.", img: "" },
+    { tag: "Book → Screen", color: "accent", art: "film", title: "Sunrise on the Reaping", text: "Suzanne Collins’s Haymitch prequel hit theaters this fall. Debate: does a prequel make a villain — or a mentor — more sympathetic?", img: "" },
+    { tag: "Classics are trending", color: "plum", art: "heart", title: "Wuthering Heights is back", text: "After the 2026 film, BookTok rediscovered Emily Brontë’s stormy 1847 novel. Is Heathcliff romantic — or a warning sign? Bring receipts.", img: "" },
+    { tag: "Word nerds", color: "mustard", art: "words", title: "“6-7” was a Word of the Year", text: "Dictionary.com picked “6-7” for 2025; Cambridge chose “parasocial.” Discuss: does a word need a definition to carry meaning?", img: "" },
+    { tag: "Challenge", color: "sage", art: "trophy", title: "Read-It-Before-You-Stream-It", text: "Finish a book before its adaptation and write a one-paragraph “which was better?” review for an independent reading bonus.", img: "", pin: true },
+    { tag: "Write club", color: "rose", art: "pen", title: "Six-word memoirs", text: "Tell your life story in exactly six words. Best ones go on the classroom wall. (Example: “Read the book. Then the sequel.”)", img: "" },
+    { tag: "Book → Screen", color: "sky", art: "globe", title: "Project Hail Mary", text: "Andy Weir’s funny, science-packed novel about a lone astronaut became a 2026 movie. Bonus: it’s a great study in first-person voice.", img: "" },
+    { tag: "Book → Screen", color: "accent", art: "film", title: "Dune: Part Three", text: "The next chapter of Frank Herbert’s saga, based on Dune Messiah, arrives in theaters this December. What happens when the hero becomes the empire?", img: "" },
+    { tag: "Classics are trending", color: "plum", art: "robot", title: "Frankenstein, reimagined", text: "Guillermo del Toro’s Frankenstein (2025) sparked new interest in Mary Shelley’s novel. Who’s the real monster? Seniors — you’re about to find out.", img: "" },
+    { tag: "Book → Screen", color: "rose", art: "stage", title: "Hamnet", text: "Maggie O’Farrell’s novel imagines the family of William Shakespeare and the son who inspired Hamlet. The 2025 film adaptation earned major awards buzz.", img: "" },
+    { tag: "BookTok shelf", color: "mustard", art: "book", title: "Romantasy rules", text: "Romance + fantasy (think dragons, rival academies and enemies-to-lovers) is still BookTok’s biggest genre. Which tropes are clichés, and which never get old?", img: "" },
+    { tag: "Word nerds", color: "sage", art: "words", title: "“Rage bait” & media literacy", text: "Oxford named “rage bait” its 2025 Word of the Year. Find one example online and explain the rhetoric it uses to make people angry.", img: "" },
+    { tag: "Write club", color: "sky", art: "pen", title: "Blackout poetry", text: "Grab a page from an old book or article and black out everything except the words that make a poem. No blank-page panic allowed.", img: "" },
+    { tag: "Stage → Screen", color: "rose", art: "music", title: "Wicked: For Good", text: "The second Wicked film (2025) finished the story Gregory Maguire started in his 1995 novel. Retellings: do they change how we see the original villain?", img: "" },
+    { tag: "Challenge", color: "accent", art: "globe", title: "Read Around the World", text: "Read a book set in (or written by an author from) a country you’ve never visited. Pin it on our classroom map!", img: "" },
+    { tag: "Poetry", color: "plum", art: "music", title: "Lyrics are poetry, too", text: "Bring in a song lyric and find one metaphor, one example of repetition, and one image. Then argue: is it a poem?", img: "" }
   ],
 
   words: [
@@ -900,15 +1341,17 @@ const SITE = {
     { w: "juxtaposition", pos: "noun", d: "placing two things side by side to highlight their differences", ex: "The juxtaposition of the mansions and the Valley of Ashes exposes inequality." },
     { w: "disillusioned", pos: "adjective", d: "disappointed after discovering something is not as good as believed", ex: "By the end of the summer, Nick is deeply disillusioned with the East." },
     { w: "nostalgia", pos: "noun", d: "a sentimental longing for the past", ex: "Gatsby’s nostalgia for 1917 shapes every choice he makes." },
-    { w: "meticulous", pos: "adjective", d: "showing great attention to detail; very careful", ex: "She kept meticulous annotations in the margins of every chapter." },
-    { w: "incredulous", pos: "adjective", d: "unwilling or unable to believe something", ex: "Nick was incredulous when Gatsby claimed he could repeat the past." },
-    { w: "vicarious", pos: "adjective", d: "experienced through someone else’s life or actions", ex: "Readers get a vicarious thrill from the glamour of the Jazz Age." },
+    { w: "meticulous", pos: "adjective", d: "showing great attention to detail; very careful", ex: "Victor’s meticulous experiments consumed him for two years." },
+    { w: "incredulous", pos: "adjective", d: "unwilling or unable to believe something", ex: "Hale grew incredulous as the accusations piled up." },
+    { w: "vicarious", pos: "adjective", d: "experienced through someone else’s life or actions", ex: "Readers get a vicarious thrill from Odysseus’s adventures." },
     { w: "ambivalent", pos: "adjective", d: "having mixed or contradictory feelings", ex: "Daisy seems ambivalent, torn between Tom and Gatsby." },
     { w: "pretentious", pos: "adjective", d: "trying to seem more important or cultured than one really is", ex: "Myrtle’s pretentious party guests talk loudly about things they don’t understand." },
-    { w: "resilient", pos: "adjective", d: "able to recover quickly from difficulty", ex: "Mama Younger is resilient, holding her family together through every loss." },
+    { w: "resilient", pos: "adjective", d: "able to recover quickly from difficulty", ex: "Penelope stays resilient through twenty years of waiting." },
     { w: "deferred", pos: "adjective", d: "postponed; put off until later", ex: "Hughes asks what happens to a dream deferred." },
-    { w: "eloquent", pos: "adjective", d: "fluent, persuasive, and expressive in speaking or writing", ex: "Her eloquent closing argument won over the entire seminar." },
-    { w: "benevolent", pos: "adjective", d: "well-meaning and kind", ex: "Nick wants to believe Gatsby is benevolent despite the rumors." }
+    { w: "eloquent", pos: "adjective", d: "fluent, persuasive, and expressive in speaking or writing", ex: "The creature becomes surprisingly eloquent after studying books." },
+    { w: "benevolent", pos: "adjective", d: "well-meaning and kind", ex: "“I was benevolent and good; misery made me a fiend.”" },
+    { w: "hysteria", pos: "noun", d: "exaggerated, uncontrollable emotion or fear, often spreading through a group", ex: "Hysteria swept through Salem faster than reason could stop it." },
+    { w: "hubris", pos: "noun", d: "excessive pride or self-confidence", ex: "Odysseus’s hubris leads him to shout his name at the Cyclops." }
   ],
 
   quotes: [
@@ -917,55 +1360,16 @@ const SITE = {
     { q: "There is no greater agony than bearing an untold story inside you.", a: "Maya Angelou" },
     { q: "If there’s a book that you want to read, but it hasn’t been written yet, then you must write it.", a: "Toni Morrison" },
     { q: "A reader lives a thousand lives before he dies. The man who never reads lives only one.", a: "George R. R. Martin, A Dance with Dragons" },
-    { q: "“Hope” is the thing with feathers — that perches in the soul.", a: "Emily Dickinson" }
+    { q: "“Hope” is the thing with feathers — that perches in the soul.", a: "Emily Dickinson" },
+    { q: "Beware; for I am fearless, and therefore powerful.", a: "Mary Shelley, Frankenstein" }
   ]
 };
+
 
 /* =====================================================================
    LEARNING CONTENT — grammar tutorials, games, rubrics, resources
    (also editable, but you rarely need to touch these)
    ===================================================================== */
-const GATSBY_GUIDE = {
-  characters: [
-    ["Nick Carraway", "Our narrator from the Midwest. Claims he’s non-judgmental — but is he reliable?"],
-    ["Jay Gatsby", "Mysterious self-made millionaire (born James Gatz) chasing Daisy and the past."],
-    ["Daisy Buchanan", "Nick’s cousin; charming, wealthy, and ultimately unwilling to leave her safe world."],
-    ["Tom Buchanan", "Daisy’s husband. Old money, arrogant, racist, and hypocritical."],
-    ["Jordan Baker", "Daisy’s friend, a pro golfer, cool and dishonest. Nick’s on-and-off interest."],
-    ["Myrtle Wilson", "Tom’s mistress, desperate to escape the Valley of Ashes."],
-    ["George Wilson", "Myrtle’s exhausted husband, a mechanic. Driven to violence by grief."]
-  ],
-  symbols: [
-    ["The green light", "Gatsby’s longing for Daisy — and the larger, always-out-of-reach American Dream."],
-    ["The Valley of Ashes", "The gray, forgotten cost of the wealthy’s lifestyle; moral and social decay."],
-    ["Eyes of Dr. T. J. Eckleburg", "A faded billboard that seems to watch everything — a stand-in for God or lost moral judgment."],
-    ["Gatsby’s mansion & shirts", "Wealth performed for an audience; Gatsby’s reinvention made visible."],
-    ["Colors (gold, white, yellow)", "Gold = wealth; white = an illusion of purity (Daisy); yellow = fake or corrupted gold."]
-  ],
-  themes: [
-    ["The corrupted American Dream", "Hard work and hope get twisted into a chase for money and status."],
-    ["Past vs. present", "Gatsby believes he can recreate 1917. The novel argues you can’t."],
-    ["Old money vs. new money", "East Egg looks down on West Egg no matter how rich it becomes."],
-    ["Illusion vs. reality", "Gatsby’s identity, Daisy’s image, and the parties are all performances."],
-    ["Carelessness of the wealthy", "Tom and Daisy “smash up things” and let others pay the price."]
-  ],
-  quotes: [
-    ["I hope she’ll be a fool — that’s the best thing a girl can be in this world, a beautiful little fool.", "Daisy, Ch. 1", "Reveals Daisy’s cynicism about the limited roles available to women."],
-    ["Can’t repeat the past? Why of course you can!", "Gatsby, Ch. 6", "Gatsby’s fatal flaw in one line: he refuses to let the past go."],
-    ["Her voice is full of money.", "Gatsby, Ch. 7", "Daisy and wealth are inseparable in Gatsby’s dream."],
-    ["They were careless people, Tom and Daisy — they smashed up things and creatures and then retreated back into their money.", "Nick, Ch. 9", "Nick’s final judgment on the rich and their lack of accountability."],
-    ["So we beat on, boats against the current, borne back ceaselessly into the past.", "Nick, Ch. 9", "The closing image: we keep striving forward while the past pulls us back."]
-  ],
-  practice: [
-    ["Why does Fitzgerald choose Nick, an outsider, as narrator?", "Nick is close enough to see everything but distant enough to judge. His Midwestern “outsider” view lets readers question East Coast wealth — though his bias toward Gatsby makes him not fully reliable."],
-    ["How does the green light’s meaning change by the end of the novel?", "At first it represents Gatsby’s hope and Daisy. After their reunion, Nick notes its “colossal significance” has vanished — it’s just a light again. By the end it expands into a symbol of everyone’s unreachable dreams."],
-    ["Who is most responsible for Gatsby’s death? Defend your answer.", "Strong answers can argue Tom (who directed Wilson), Daisy (who drove and stayed silent), Wilson (who fired the gun), or Gatsby himself (whose obsession put him there). The key: use specific textual evidence."],
-    ["What is the significance of the Valley of Ashes being located between West Egg and New York?", "Physically and symbolically, the wealthy must pass through the wreckage their lifestyle creates — but they barely notice it. It connects the glamour to its human cost."],
-    ["Is Gatsby “great”? Consider both sides.", "He’s great in his hope, loyalty, and capacity to dream; he’s not great in his dishonesty, criminal wealth, and obsession. Fitzgerald’s title may be sincere, ironic — or both."]
-  ],
-  vocab: ["ostentatious", "ephemeral", "nostalgia", "disillusioned", "juxtaposition", "incredulous"]
-};
-
 const LESSONS = [
   {
     id: "commas", title: "Commas", tag: "The pause button", color: "accent", glyph: ",",
@@ -1214,25 +1618,12 @@ const REMIX = [
   ["“This book is brainrot-proof, it’s still relevant.”", ["The novel’s themes remain strikingly relevant to modern readers.", "This book is still pretty good today.", "This book is outdated and confusing."], "Formal register: “remain strikingly relevant.”"]
 ];
 
-const GATSBY_QUOTES = [
-  ["“I hope she’ll be a fool — that’s the best thing a girl can be in this world, a beautiful little fool.”", "Daisy"],
-  ["“Can’t repeat the past? Why of course you can!”", "Gatsby"],
-  ["“Her voice is full of money.”", "Gatsby"],
-  ["“They’re a rotten crowd. You’re worth the whole damn bunch put together.”", "Nick"],
-  ["“Civilization’s going to pieces.”", "Tom"],
-  ["“I like large parties. They’re so intimate. At small parties there isn’t any privacy.”", "Jordan"],
-  ["“God sees everything.”", "George Wilson"],
-  ["“I’m p-paralyzed with happiness.”", "Daisy"],
-  ["“I’m going to fix everything just the way it was before.”", "Gatsby"]
-];
-const GQ_NAMES = ["Nick", "Gatsby", "Daisy", "Tom", "Jordan", "George Wilson", "Myrtle"];
-
 const GAMES = [
   { id: "device", title: "Device Detective", blurb: "Spot the literary device hiding in each line.", color: "plum", glyph: "≈", skill: "Literary devices" },
   { id: "glitch", title: "Grammar Glitch", blurb: "Three sentences. One is flawless. Find it fast.", color: "accent", glyph: "Aa", skill: "Grammar & usage" },
   { id: "remix", title: "Register Remix", blurb: "Translate slang into essay-ready academic English.", color: "sky", glyph: "fr→", skill: "Academic voice" },
   { id: "scramble", title: "Word Unscramble", blurb: "Rebuild this unit’s power vocab, one tile at a time.", color: "sage", glyph: "W?", skill: "Vocabulary" },
-  { id: "quotes", title: "Who Said It?", blurb: "Gatsby edition. Match the quote to the character.", color: "mustard", glyph: "“!”", skill: "Close reading" }
+  { id: "quotes", title: "Who Said It?", blurb: "Match the quote to the character from your class’s text.", color: "mustard", glyph: "“!”", skill: "Close reading" }
 ];
 
 /* ---------- WRITING PROMPTS ---------- */
@@ -1357,6 +1748,27 @@ const PAGES = [
   { id: "about", label: "About & Contact", short: "About", icon: "user", color: "accent", desc: "Bio, course overview & how to reach me" }
 ];
 const pageOf = id => PAGES.find(p => p.id === id);
+const GRADES = Object.keys(SITE.grades).map(Number);
+let grade = +store.get("grade", 0);
+if (!SITE.grades[grade]) grade = 0;                        // 0 = student hasn’t picked yet
+const GR = () => SITE.grades[grade || GRADES[0]];
+function setGrade(g) { grade = +g; store.set("grade", grade); updateGradeChip(); }
+function gradeBar() {
+  return `<div class="gradebar rise" style="--d:2" role="tablist" aria-label="Choose your grade">${GRADES.map(g => `<button role="tab" class="c-${SITE.grades[g].color}" data-act="grade" data-g="${g}" aria-selected="${g === (grade || GRADES[0])}"><b>${g}</b><span>${SITE.grades[g].label}</span></button>`).join("")}</div>`;
+}
+function updateGradeChip() {
+  const c = $("#gradeChip"); if (!c) return;
+  c.className = "grade-chip c-" + (grade ? GR().color : "plum");
+  c.innerHTML = grade ? `${icon("cap")}<span>Grade ${grade}</span>` : `${icon("cap")}<span>Pick grade</span>`;
+}
+function openGradePicker() {
+  openModal(`<span class="eyebrow">which class are you in? ✦</span><h2 style="margin-top:6px">Choose your grade</h2><p class="muted" style="margin-top:6px">Your agenda, current unit and reading list will update to match.</p>
+    <div class="grade-cards" style="margin-top:20px">${GRADES.map(g => gradeCard(g)).join("")}</div>`, null, "Choose your grade");
+}
+function gradeCard(g) {
+  const x = SITE.grades[g];
+  return `<button class="card grade-card lift c-${x.color} ${g === grade ? "on" : ""}" data-act="pickgrade" data-g="${g}"><span class="gnum">${x.glyph}</span><div><span class="tiny">${x.label}</span><h3>${x.unit.title}</h3><p>${x.tagline}</p></div><span class="chip">${icon("book")} ${x.books[0].title}</span></button>`;
+}
 
 /* ---------------- helpers: toast, confetti, copy, download, speak ---------------- */
 let toastT;
@@ -1444,8 +1856,8 @@ function openMore() {
 }
 
 /* ---------------- shared bits ---------------- */
-const week = () => { const m = parseD(SITE.weekOf); return SITE.agenda.map((a, i) => ({ ...a, date: addDays(m, i) })); };
-const events = () => SITE.upcoming.map(u => ({ ...u, d: parseD(u.date), e: parseD(u.end || u.date) })).sort((a, b) => a.d - b.d);
+const week = () => { const m = parseD(SITE.weekOf); return GR().agenda.map((a, i) => ({ ...a, date: addDays(m, i) })); };
+const events = () => [...SITE.upcoming, ...GR().upcoming].map(u => ({ ...u, d: parseD(u.date), e: parseD(u.end || u.date) })).sort((a, b) => a.d - b.d);
 const futureEvents = () => events().filter(e => e.e >= today());
 function countdown(ev) {
   const t = today(); if (ev.d <= t && ev.e >= t) return "Happening now";
@@ -1459,8 +1871,39 @@ function coverHTML(b, big) {
   if (m === "deco") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width=".8">${Array.from({ length: 15 }, (_, i) => { const a = (-70 + i * 10) * Math.PI / 180; return `<line x1="60" y1="170" x2="${(60 + Math.sin(a) * 170).toFixed(1)}" y2="${(170 - Math.cos(a) * 170).toFixed(1)}"/>`; }).join("")}<circle cx="60" cy="170" r="40"/><circle cx="60" cy="170" r="55"/><circle cx="92" cy="40" r="5" fill="#7CD08B" stroke="none"/></svg>`;
   if (m === "sun") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1"><circle cx="60" cy="150" r="30" fill="currentColor" opacity=".35"/>${Array.from({ length: 12 }, (_, i) => { const a = (-90 + i * 16.4) * Math.PI / 180; return `<line x1="${(60 + Math.cos(a) * 38).toFixed(1)}" y1="${(150 + Math.sin(a) * 38).toFixed(1)}" x2="${(60 + Math.cos(a) * 60).toFixed(1)}" y2="${(150 + Math.sin(a) * 60).toFixed(1)}"/>`; }).join("")}</svg>`;
   if (m === "dream") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" fill="currentColor">${[[20, 30, 2], [90, 22, 3], [70, 60, 1.5], [30, 90, 2.5], [100, 100, 2], [50, 130, 1.5], [85, 140, 3], [15, 140, 1.5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join("")}<path d="M80 75a18 18 0 1 0 18 22 14 14 0 1 1-18-22z" opacity=".7"/></svg>`;
+  if (m === "wave") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.2">${[96, 110, 124, 138, 152].map(y => `<path d="M-5 ${y} q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>`).join("")}<path d="M60 70l-14 22h28z" fill="currentColor" opacity=".6"/><path d="M60 50v42" /></svg>`;
+  if (m === "flame") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMax slice" fill="currentColor"><path d="M60 158c22 0 34-14 34-34 0-22-16-32-22-52-10 10-14 20-14 30-6-6-10-12-10-22-12 12-22 26-22 44 0 20 12 34 34 34z" opacity=".35"/><path d="M60 158c12 0 18-8 18-18 0-12-8-18-12-28-6 6-8 12-8 18-4-4-6-8-6-12-6 6-10 14-10 22 0 10 6 18 18 18z" opacity=".55"/></svg>`;
+  if (m === "bolt") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1"><path d="M70 40L46 92h20l-12 44 34-60H66l14-36z" fill="currentColor" opacity=".45" stroke="none"/>${[30, 50, 70].map(r => `<circle cx="62" cy="90" r="${r}" opacity=".5"/>`).join("")}</svg>`;
   if (m === "tongue") art = `<svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.2">${[60, 80, 100, 120, 140].map(y => `<path d="M-5 ${y} q15 -10 30 0 t30 0 t30 0 t30 0 t30 0"/>`).join("")}</svg>`;
   return `<div class="cover" style="--bg:${b.cover.bg};--fg:${b.cover.fg};color:${b.cover.fg}${big ? ";max-width:220px" : ""}">${art}<div class="ct">${b.title}</div><div class="ca">${b.author}</div></div>`;
+}
+
+/* ---------------- LIT FEED: weekly rotation + illustrations ---------------- */
+function mondayOf(d) { const x = new Date(d); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); x.setHours(0, 0, 0, 0); return x; }
+function weeklyFeed(n = 6) {
+  const F = SITE.feed, pins = F.filter(f => f.pin), rest = F.filter(f => !f.pin), k = Math.max(0, n - pins.length);
+  if (!rest.length) return pins.slice(0, n);
+  const wk = Math.round((mondayOf(today()) - new Date(2026, 0, 5)) / (7 * 864e5));
+  const start = ((wk * k) % rest.length + rest.length) % rest.length;
+  const pick = Array.from({ length: Math.min(k, rest.length) }, (_, i) => rest[(start + i) % rest.length]);
+  return [...pick.slice(0, 2), ...pins, ...pick.slice(2)].slice(0, n);
+}
+function feedArt(kind, i) {
+  const W = "#FFFFFF", Y = "#F4D28A", O = "currentColor";
+  const dots = `<g fill="${W}" opacity=".7"><circle cx="40" cy="30" r="3"/><circle cx="160" cy="22" r="2"/><circle cx="120" cy="60" r="2.5"/><circle cx="20" cy="80" r="2"/></g><path d="M210 18l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="${Y}"/>`;
+  const art = {
+    film: `<g transform="translate(176 22)"><rect x="0" y="22" width="96" height="66" rx="8" fill="${W}" stroke="${O}" stroke-width="3"/><path d="M0 22l92-20 4 18z" fill="${O}"/><path d="M14 19l10-16M34 14l10-16M54 10l10-16M74 6l8-12" stroke="${W}" stroke-width="5"/><circle cx="48" cy="55" r="18" fill="${Y}"/><path d="M42 45v20l16-10z" fill="${O}"/></g><g transform="translate(118 72) rotate(-12)"><rect width="50" height="34" rx="4" fill="${O}" opacity=".85"/><g fill="${W}">${[6, 18, 30, 42].map(x => `<rect x="${x}" y="4" width="5" height="5" rx="1"/><rect x="${x}" y="25" width="5" height="5" rx="1"/>`).join("")}</g></g>`,
+    book: `<g transform="translate(150 30)"><rect x="20" y="70" width="110" height="18" rx="4" fill="${O}" opacity=".85"/><rect x="30" y="54" width="96" height="16" rx="4" fill="${Y}"/><rect x="16" y="38" width="106" height="16" rx="4" fill="${W}" stroke="${O}" stroke-width="2.5"/><path d="M70 30q-26-14-56-6V-6q30-8 56 6zM70 30q26-14 56-6V-6q-30-8-56 6z" fill="${W}" stroke="${O}" stroke-width="2.5" stroke-linejoin="round" transform="translate(-4 4) scale(.85)"/></g>`,
+    words: `<g transform="translate(150 20)"><path d="M10 10h90a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12H44l-18 16V68H10A12 12 0 0 1-2 56V22A12 12 0 0 1 10 10z" fill="${W}" stroke="${O}" stroke-width="3"/><text x="52" y="52" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="800" font-size="28" fill="${O}">Aa</text><path d="M96 46h40a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10h-6v12l-14-12H96a10 10 0 0 1-10-10V56a10 10 0 0 1 10-10z" fill="${Y}"/><text x="116" y="78" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="20" fill="${O}">?!</text></g>`,
+    trophy: `<g transform="translate(180 14)"><path d="M20 10h60v28a30 30 0 0 1-60 0z" fill="${Y}" stroke="${O}" stroke-width="3"/><path d="M20 18H6v8a16 16 0 0 0 16 16M80 18h14v8a16 16 0 0 1-16 16" fill="none" stroke="${O}" stroke-width="3"/><rect x="42" y="68" width="16" height="16" fill="${O}"/><rect x="28" y="84" width="44" height="14" rx="4" fill="${W}" stroke="${O}" stroke-width="3"/><path d="M50 24l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1z" fill="${W}"/></g>`,
+    pen: `<g transform="translate(150 18)"><rect x="40" y="6" width="84" height="100" rx="8" fill="${W}" stroke="${O}" stroke-width="3" transform="rotate(6 80 56)"/><path d="M58 34h50M58 50h50M58 66h34" stroke="${O}" stroke-width="3" stroke-linecap="round" opacity=".5" transform="rotate(6 80 56)"/><g transform="rotate(-40 40 80)"><rect x="0" y="72" width="80" height="14" rx="3" fill="${Y}" stroke="${O}" stroke-width="2.5"/><path d="M80 72l16 7-16 7z" fill="${W}" stroke="${O}" stroke-width="2.5"/></g></g>`,
+    stage: `<g transform="translate(150 6)"><path d="M0 0h140v14H0z" fill="${O}"/><path d="M0 14c10 40 20 70 6 110H0zM140 14c-10 40-20 70-6 110h6z" fill="${O}" opacity=".85"/><ellipse cx="70" cy="112" rx="50" ry="10" fill="${Y}" opacity=".8"/><g transform="translate(44 44)"><path d="M0 0h26v18a13 13 0 0 1-26 0z" fill="${W}" stroke="${O}" stroke-width="2.5"/><path d="M7 10h3M17 10h3M8 22q5 4 10 0" stroke="${O}" stroke-width="2.5" fill="none"/></g><g transform="translate(70 52) rotate(12)"><path d="M0 0h26v18a13 13 0 0 1-26 0z" fill="${Y}" stroke="${O}" stroke-width="2.5"/><path d="M7 10h3M17 10h3M8 25q5-4 10 0" stroke="${O}" stroke-width="2.5" fill="none"/></g></g>`,
+    music: `<g transform="translate(170 16)" fill="${O}"><path d="M30 20l60-14v62" fill="none" stroke="${O}" stroke-width="5"/><path d="M30 20v62" stroke="${O}" stroke-width="5"/><ellipse cx="22" cy="84" rx="12" ry="9"/><ellipse cx="82" cy="70" rx="12" ry="9"/><circle cx="104" cy="22" r="6" fill="${Y}"/><path d="M-6 40q10-10 20 0t20 0" stroke="${W}" stroke-width="3" fill="none"/></g>`,
+    globe: `<g transform="translate(184 14)"><circle cx="48" cy="50" r="44" fill="${W}" stroke="${O}" stroke-width="3"/><ellipse cx="48" cy="50" rx="18" ry="44" fill="none" stroke="${O}" stroke-width="2.5"/><path d="M6 36h84M6 64h84M48 6v88" stroke="${O}" stroke-width="2.5"/><path d="M20 30q10-6 18 2t4 16q-8 4-14-4zM60 60q10-4 16 4t-6 14q-10-2-10-18z" fill="${Y}"/><path d="M100 4l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="${O}"/></g>`,
+    heart: `<g transform="translate(176 14)"><path d="M50 96S6 70 6 38A22 22 0 0 1 50 26a22 22 0 0 1 44 12c0 32-44 58-44 58z" fill="${W}" stroke="${O}" stroke-width="3"/><path d="M50 78S22 60 22 40a12 12 0 0 1 24-4" fill="none" stroke="${Y}" stroke-width="5" stroke-linecap="round"/><path d="M98 0l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="${O}"/></g>`,
+    robot: `<g transform="translate(180 12)"><path d="M48 4v14" stroke="${O}" stroke-width="3"/><circle cx="48" cy="4" r="5" fill="${Y}"/><rect x="10" y="18" width="76" height="58" rx="16" fill="${W}" stroke="${O}" stroke-width="3"/><circle cx="34" cy="44" r="8" fill="${O}"/><circle cx="62" cy="44" r="8" fill="${O}"/><circle cx="36" cy="42" r="2.5" fill="${W}"/><circle cx="64" cy="42" r="2.5" fill="${W}"/><path d="M36 62q12 8 24 0" stroke="${O}" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="24" y="80" width="48" height="26" rx="8" fill="${Y}" stroke="${O}" stroke-width="3"/><path d="M42 88l4 6 8-10" stroke="${O}" stroke-width="3" fill="none"/></g>`
+  };
+  return `<svg class="fart" viewBox="0 0 300 130" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">${dots}${art[kind] || art.book}</svg>`;
 }
 
 /* =====================================================================
@@ -1473,50 +1916,50 @@ let wotdOffset = 0;
 const HERO_ART = `
 <svg viewBox="0 0 420 360" role="img" aria-label="A floating open book above a stack of books and a mug of tea">
   <defs>
-    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C86E"/><stop offset="1" stop-color="#EE8A5E"/></linearGradient>
+    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE0C3"/><stop offset="1" stop-color="#F3BFB2"/></linearGradient>
   </defs>
   <path d="M212 26C306 18 392 88 388 182c-4 92-82 160-178 156C114 334 34 272 38 178 42 88 120 34 212 26Z" fill="url(#hb)" opacity=".92"/>
-  <g class="spin"><circle cx="356" cy="58" r="36" fill="#2A2320"/><text font-family="Caveat" font-weight="700" font-size="15" fill="#FBF6EE"><textPath href="#circ" startOffset="0">read · write · think · repeat ·</textPath></text></g>
+  <g class="spin"><circle cx="356" cy="58" r="36" fill="#5A927C"/><text font-family="Caveat" font-weight="700" font-size="15" fill="#FBF6EE"><textPath href="#circ" startOffset="0">read · write · think · repeat ·</textPath></text></g>
   <path id="circ" d="M356 34a24 24 0 1 1 0 48a24 24 0 1 1 0-48" fill="none"/>
-  <text x="356" y="66" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="800" font-size="22" fill="#F6C86E">M</text>
+  <text x="356" y="66" text-anchor="middle" font-family="Fraunces" font-style="italic" font-weight="800" font-size="22" fill="#FFFFFF">M</text>
   <!-- book stack -->
   <g>
-    <rect x="92" y="292" width="236" height="40" rx="7" fill="#1F3A47"/><rect x="92" y="292" width="236" height="7" rx="3" fill="#fff" opacity=".12"/><rect x="300" y="292" width="10" height="40" fill="#F2C14E"/>
-    <rect x="110" y="254" width="204" height="38" rx="7" fill="#7B5583"/><rect x="128" y="268" width="90" height="4" rx="2" fill="#fff" opacity=".45"/><rect x="128" y="276" width="60" height="4" rx="2" fill="#fff" opacity=".3"/>
-    <rect x="100" y="216" width="214" height="38" rx="7" fill="#D65F3A"/><rect x="100" y="216" width="14" height="38" rx="4" fill="#000" opacity=".15"/><circle cx="290" cy="235" r="8" fill="#FBF6EE" opacity=".8"/>
+    <rect x="92" y="292" width="236" height="40" rx="7" fill="#6E9CC9"/><rect x="92" y="292" width="236" height="7" rx="3" fill="#fff" opacity=".12"/><rect x="300" y="292" width="10" height="40" fill="#F2C14E"/>
+    <rect x="110" y="254" width="204" height="38" rx="7" fill="#9A89C6"/><rect x="128" y="268" width="90" height="4" rx="2" fill="#fff" opacity=".45"/><rect x="128" y="276" width="60" height="4" rx="2" fill="#fff" opacity=".3"/>
+    <rect x="100" y="216" width="214" height="38" rx="7" fill="#E8998A"/><rect x="100" y="216" width="14" height="38" rx="4" fill="#000" opacity=".15"/><circle cx="290" cy="235" r="8" fill="#FBF6EE" opacity=".8"/>
   </g>
   <!-- mug -->
   <g>
-    <path d="M238 172h52v34a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10z" fill="#FBF6EE" stroke="#2A2320" stroke-width="3"/>
-    <path d="M290 180h6a10 10 0 0 1 0 20h-6" fill="none" stroke="#2A2320" stroke-width="3"/>
+    <path d="M238 172h52v34a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10z" fill="#FBF6EE" stroke="#3D4250" stroke-width="3"/>
+    <path d="M290 180h6a10 10 0 0 1 0 20h-6" fill="none" stroke="#3D4250" stroke-width="3"/>
     <path d="M250 188h28" stroke="#4F8160" stroke-width="4" stroke-linecap="round"/>
-    <path class="steam" d="M252 162c-6-8 6-12 0-22M266 160c-6-8 6-12 0-22M280 162c-6-8 6-12 0-22" stroke="#2A2320" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path class="steam" d="M252 162c-6-8 6-12 0-22M266 160c-6-8 6-12 0-22M280 162c-6-8 6-12 0-22" stroke="#3D4250" stroke-width="2.5" fill="none" stroke-linecap="round"/>
   </g>
   <!-- floating open book -->
   <g class="float">
-    <path d="M206 150Q166 130 118 142V64Q166 52 206 74Z" fill="#FFFDF9" stroke="#2A2320" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M206 150Q246 130 294 142V64Q246 52 206 74Z" fill="#FFFDF9" stroke="#2A2320" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M206 150Q166 130 118 142V64Q166 52 206 74Z" fill="#FFFDF9" stroke="#3D4250" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M206 150Q246 130 294 142V64Q246 52 206 74Z" fill="#FFFDF9" stroke="#3D4250" stroke-width="3" stroke-linejoin="round"/>
     <path d="M132 84q30-8 60 2M132 98q30-8 60 2M132 112q30-8 60 2M220 86q30-10 60-2M220 100q30-10 60-2M220 114q30-10 42-4" stroke="#8E8378" stroke-width="2.4" fill="none" stroke-linecap="round"/>
   </g>
   <!-- floating letters -->
-  <text class="float d2" x="150" y="40" font-family="Fraunces" font-weight="800" font-style="italic" font-size="38" fill="#2A2320">A</text>
-  <text class="float d3" x="250" y="34" font-family="Fraunces" font-weight="800" font-size="34" fill="#7B5583">&amp;</text>
-  <text class="float" x="70" y="120" font-family="Fraunces" font-weight="800" font-size="34" fill="#1F3A47">?</text>
+  <text class="float d2" x="150" y="40" font-family="Fraunces" font-weight="800" font-style="italic" font-size="38" fill="#3D4250">A</text>
+  <text class="float d3" x="250" y="34" font-family="Fraunces" font-weight="800" font-size="34" fill="#8573B5">&amp;</text>
+  <text class="float" x="70" y="120" font-family="Fraunces" font-weight="800" font-size="34" fill="#568BC0">?</text>
   <text class="float d2" x="318" y="138" font-family="Fraunces" font-weight="800" font-style="italic" font-size="32" fill="#FBF6EE">“</text>
   <path class="twinkle" d="M58 214l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#FBF6EE"/>
-  <path class="twinkle" style="animation-delay:-1.2s" d="M372 236l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#2A2320"/>
+  <path class="twinkle" style="animation-delay:-1.2s" d="M372 236l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#3D4250"/>
   <!-- pencil -->
-  <g transform="rotate(-28 70 300)"><rect x="40" y="292" width="88" height="14" rx="3" fill="#E2A834" stroke="#2A2320" stroke-width="2.5"/><path d="M128 292l18 7-18 7z" fill="#F6E2C0" stroke="#2A2320" stroke-width="2.5" stroke-linejoin="round"/><rect x="34" y="292" width="10" height="14" rx="2" fill="#CF5470" stroke="#2A2320" stroke-width="2.5"/></g>
+  <g transform="rotate(-28 70 300)"><rect x="40" y="292" width="88" height="14" rx="3" fill="#E2A834" stroke="#3D4250" stroke-width="2.5"/><path d="M128 292l18 7-18 7z" fill="#F6E2C0" stroke="#3D4250" stroke-width="2.5" stroke-linejoin="round"/><rect x="34" y="292" width="10" height="14" rx="2" fill="#CF5470" stroke="#3D4250" stroke-width="2.5"/></g>
 </svg>`;
 
 VIEWS.home = () => {
-  const T = SITE.teacher, t = today(), U = SITE.unit;
+  const T = SITE.teacher, t = today(), U = GR().unit, X = GR();
   const wk = week(), td = wk.find(d => sameDay(d.date, t));
   const fut = futureEvents();
   const nextBig = fut.find(e => e.type === "due" || e.type === "test") || fut[0];
   const words = SITE.words, w = words[(daySeed() + wotdOffset) % words.length];
   const qt = SITE.quotes[daySeed() % SITE.quotes.length];
-  const reading = SITE.books[0];
+  const reading = X.books[0];
   const dow = t.getDay(), weekend = dow === 0 || dow === 6;
   const brk = events().find(e => e.type === "break" && e.d <= t && e.e >= t);
 
@@ -1534,7 +1977,7 @@ VIEWS.home = () => {
     todayBody = `<h3 style="margin:18px 0 8px;font-size:1.5rem">Agenda coming soon</h3><p class="muted">Today’s plan hasn’t been posted yet. Check the full agenda for what’s coming up.</p>`;
   }
 
-  const tick = [`Now reading: ${reading.title}`, `Unit ${U.number}: ${U.title}`, nextBig ? `${nextBig.title} · ${countdown(nextBig)}` : "", `Word of the day: ${w.w}`, ...SITE.feed.slice(0, 3).map(f => f.title), T.tagline].filter(Boolean);
+  const tick = [...GRADES.map(g => `${SITE.grades[g].label}: ${SITE.grades[g].books[0].title}`), nextBig ? `${nextBig.title} · ${countdown(nextBig)}` : "", `Word of the day: ${w.w}`, ...SITE.feed.slice(0, 3).map(f => f.title), T.tagline].filter(Boolean);
   const tickHTML = tick.map(x => `<span>${x}</span>`).join("");
 
   return `
@@ -1545,11 +1988,10 @@ VIEWS.home = () => {
       <h1 class="rise" style="--d:1">Where every story <em>finds its reader.</em></h1>
       <p class="lede rise" style="--d:2">Hi, I’m ${T.name}! This is our class hub for ${T.course} — your agenda, readings, grammar help, a writing studio, and games that make you sharper without feeling like homework.</p>
       <div class="cta rise" style="--d:3">
-        <a class="btn primary" href="#/agenda">${icon("calendar")} This week</a>
-        <a class="btn ghost" href="#/unit">${icon("book")} Current unit</a>
+        ${grade ? `<a class="btn primary" href="#/agenda">${icon("calendar")} ${X.label}: this week</a><a class="btn ghost" href="#/unit">${icon("book")} Current unit</a>` : `<button class="btn primary" data-act="gradepicker">${icon("cap")} Choose your grade</button><a class="btn ghost" href="#/about">${icon("user")} Meet Mrs. Mackey</a>`}
       </div>
       <div class="hero-meta rise" style="--d:4">
-        <span class="chip c-sage">${icon("book")} Reading: ${reading.title}</span>
+        ${grade ? `<span class="chip c-${X.color}">${icon("cap")} ${X.label}</span><span class="chip c-sage">${icon("book")} Reading: ${reading.title}</span>` : `<span class="chip c-sage">${icon("cap")} Grades 9 · 10 · 11 · 12</span>`}
         <span class="chip c-plum">${icon("pin")} ${T.room}</span>
         <span class="chip c-sky">${icon("cap")} ${T.year}</span>
       </div>
@@ -1560,11 +2002,17 @@ VIEWS.home = () => {
   <div class="ticker" aria-hidden="true"><div class="ticker-track">${tickHTML}${tickHTML}</div></div>
 
   <section class="section">
+    <div class="section-head"><div><span class="eyebrow">find your class ✦</span><h2>Choose your grade</h2><p>Pick your class to see your own agenda, current unit, reading list and study guides.</p></div></div>
+    <div class="grade-cards">${GRADES.map(g => gradeCard(g)).join("")}</div>
+  </section>
+
+  <section class="section">
+    ${grade ? "" : `<p class="note" style="margin-bottom:10px">Showing ${X.label} until you choose your grade ↑</p>`}
     <div class="bento">
       <article class="card pad-lg today rise c-accent">
         <div class="today-date">
           <div class="date-badge"><small>${fmt(t, { month: "short" })}</small><b>${t.getDate()}</b></div>
-          <div><div class="tiny">Today in class</div><div class="display" style="font-size:1.55rem;font-weight:700">${fmt(t, { weekday: "long" })}</div></div>
+          <div><div class="tiny">Today in ${X.label}</div><div class="display" style="font-size:1.55rem;font-weight:700">${fmt(t, { weekday: "long" })}</div></div>
         </div>
         ${todayBody}
         <div class="row" style="margin-top:20px"><a class="link" href="#/agenda">Full weekly agenda ${icon("arrow")}</a></div>
@@ -1599,14 +2047,14 @@ VIEWS.home = () => {
     <div class="section-head"><div><span class="eyebrow">everything you need</span><h2>Explore the hub</h2></div></div>
     <div class="g" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))">
       ${PAGES.filter(p => p.id !== "home").map((p, i) => `<a class="card tile lift rise c-${p.color}" style="--d:${i}" href="#/${p.id}"><span class="ic">${icon(p.icon, "i-lg")}</span><div><h3>${p.label}</h3><p>${p.desc}</p></div><div class="go"><span>Open</span>${icon("arrow")}</div></a>`).join("")}
-      <a class="card tile lift rise quote-card" style="--d:7" href="#/about"><span class="ic" style="background:var(--accent);color:#fff">${icon("mail", "i-lg")}</span><div><h3 style="color:var(--paper)">Need help?</h3><p style="color:var(--paper);opacity:.75">Questions, extra help, or just say hi.</p></div><div class="go" style="color:var(--paper);opacity:.8"><span>Contact me</span>${icon("arrow")}</div></a>
+      <a class="card tile lift rise quote-card c-accent" style="--d:7" href="#/about"><span class="ic" style="background:var(--card)">${icon("mail", "i-lg")}</span><div><h3>Need help?</h3><p>Questions, extra help, or just say hi.</p></div><div class="go"><span>Contact me</span>${icon("arrow")}</div></a>
     </div>
   </section>
 
   <section class="section">
-    <div class="section-head"><div><span class="eyebrow">the lit feed ✦ what’s trending</span><h2>Stories everyone’s talking about</h2><p>Books, screens, and words making noise right now — perfect for discussion, independent reading, or extra credit.</p></div></div>
+    <div class="section-head"><div><span class="eyebrow">the lit feed ✦ what’s trending this week</span><h2>Stories everyone’s talking about</h2><p>Books, screens, and words making noise right now — perfect for discussion, independent reading, or extra credit. <span class="chip c-sage" style="margin-left:4px">${icon("refresh")} Fresh picks every Monday · week of ${fmt(mondayOf(today()), { month: "short", day: "numeric" })}</span></p></div></div>
     <div class="feed">
-      ${SITE.feed.map((f, i) => `<article class="card feed-card lift rise c-${f.color}" style="--d:${i}"><div class="feed-art"><svg class="i deco" aria-hidden="true"><use href="#i-${f.icon}"/></svg><span class="chip">${icon(f.icon)} ${f.tag}</span></div><div class="feed-body"><h3>${f.title}</h3><p>${f.text}</p></div></article>`).join("")}
+      ${weeklyFeed().map((f, i) => `<article class="card feed-card lift rise c-${f.color}" style="--d:${i}"><div class="feed-art">${f.img ? `<img src="${f.img}" alt="" loading="lazy">` : feedArt(f.art, i)}<span class="chip">${f.tag}</span></div><div class="feed-body"><h3>${f.title}</h3><p>${f.text}</p></div></article>`).join("")}
     </div>
   </section>`;
 };
@@ -1619,8 +2067,9 @@ VIEWS.agenda = () => {
   const todayIdx = wk.findIndex(d => sameDay(d.date, t));
   const fut = futureEvents();
   return `
-  ${pageHead("plan your week ✦", `The <em>weekly</em> agenda`, `Week of ${label}. Tap any day for details — homework is in the yellow boxes.`)}
-  <div class="row rise" style="--d:3;margin:10px 0 22px"><span class="chip c-sky">${icon("calendar")} Week of ${label}</span>${todayIdx > -1 ? `<span class="chip c-accent"><span class="pill-dot"></span> Today is ${fmt(t, { weekday: "long" })}</span>` : ""}<span class="chip c-sage">${icon("book")} Unit ${SITE.unit.number}: ${SITE.unit.title}</span></div>
+  ${pageHead(`${GR().label} ✦ plan your week`, `The <em>weekly</em> agenda`, `Week of ${label}. Tap any day for details — homework is in the yellow boxes.`)}
+  ${gradeBar()}
+  <div class="row rise" style="--d:3;margin:10px 0 22px"><span class="chip c-sky">${icon("calendar")} Week of ${label}</span>${todayIdx > -1 ? `<span class="chip c-accent"><span class="pill-dot"></span> Today is ${fmt(t, { weekday: "long" })}</span>` : ""}<span class="chip c-sage">${icon("book")} Unit ${GR().unit.number}: ${GR().unit.title}</span></div>
   <div class="week">
     ${wk.map((d, i) => {
       const isT = i === todayIdx, past = d.date < t && !isT, collapsed = todayIdx > -1 ? !isT : i !== 0;
@@ -1673,17 +2122,18 @@ MOUNT.agenda = () => { $("#calCard").innerHTML = calHTML(); };
 
 /* ---------------- CURRENT UNIT ---------------- */
 VIEWS.unit = () => {
-  const U = SITE.unit, s = parseD(U.start), e = parseD(U.end), t = today();
+  const U = GR().unit, BOOKS = GR().books, s = parseD(U.start), e = parseD(U.end), t = today();
   const pct = Math.max(0, Math.min(100, Math.round((t - s) / (e - s) * 100)));
   const totalW = Math.max(1, Math.ceil((e - s) / (7 * 864e5))), curW = Math.max(1, Math.min(totalW, Math.ceil((t - s + 864e5) / (7 * 864e5))));
   return `
-  ${pageHead(`unit ${U.number} ✦ now reading`, `Current unit &amp; <em>reading list</em>`, "Summaries, study guides, links, and handouts — everything for this unit in one place.")}
-  <article class="card unit-hero rise" style="--d:2;margin-top:18px">
-    <svg class="deco-lines" viewBox="0 0 200 200" fill="none" stroke="#F2C14E" stroke-width=".8">${Array.from({ length: 18 }, (_, i) => { const a = (i * 10) * Math.PI / 180; return `<line x1="100" y1="100" x2="${(100 + Math.cos(a) * 100).toFixed(1)}" y2="${(100 + Math.sin(a) * 100).toFixed(1)}"/>`; }).join("")}<circle cx="100" cy="100" r="40"/><circle cx="100" cy="100" r="70"/></svg>
+  ${pageHead(`${GR().label} ✦ unit ${U.number}`, `Current unit &amp; <em>reading list</em>`, "Summaries, study guides, links, and handouts — everything for this unit in one place.")}
+  ${gradeBar()}
+  <article class="card unit-hero rise c-${GR().color}" style="--d:2;margin-top:4px">
+    <svg class="deco-lines" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".8">${Array.from({ length: 18 }, (_, i) => { const a = (i * 10) * Math.PI / 180; return `<line x1="100" y1="100" x2="${(100 + Math.cos(a) * 100).toFixed(1)}" y2="${(100 + Math.sin(a) * 100).toFixed(1)}"/>`; }).join("")}<circle cx="100" cy="100" r="40"/><circle cx="100" cy="100" r="70"/></svg>
     <div class="unit-hero-grid">
       <div>
         <span class="eyebrow">Unit ${U.number} · ${U.subtitle}</span>
-        <h2 style="margin:10px 0 14px">${U.title.replace("Dream", "<em>Dream</em>")}</h2>
+        <h2 style="margin:10px 0 14px">${U.title.replace(/(\S+)$/, "<em>$1</em>")}</h2>
         <p>${U.summary}</p>
         <div style="margin-top:22px;max-width:420px">
           <div class="row between small" style="margin-bottom:8px;font-weight:800"><span>Week ${curW} of ${totalW}</span><span>${pct}% through</span></div>
@@ -1691,7 +2141,7 @@ VIEWS.unit = () => {
         </div>
       </div>
       <div>
-        <div class="tiny" style="color:#F2C14E">Essential questions</div>
+        <div class="tiny" style="color:var(--c)">Essential questions</div>
         <ul class="eq">${U.questions.map(q => `<li>${q}</li>`).join("")}</ul>
       </div>
     </div>
@@ -1700,7 +2150,7 @@ VIEWS.unit = () => {
   <section class="section">
     <div class="section-head"><div><span class="eyebrow">the reading list</span><h2>What we’re reading</h2><p>Tap a book for its summary, links, and study tools.</p></div></div>
     <div class="books">
-      ${SITE.books.map((b, i) => `<button class="card book lift rise c-${b.statusColor}" style="--d:${i}" data-act="book" data-id="${b.id}" aria-label="Open ${b.title}">
+      ${BOOKS.map((b, i) => `<button class="card book lift rise c-${b.statusColor}" style="--d:${i}" data-act="book" data-id="${b.id}" aria-label="Open ${b.title}">
         ${coverHTML(b)}
         <div class="book-meta"><span class="chip">${b.status}</span><span class="tiny">${b.kind} · ${b.year}</span></div>
         <div><h3>${b.title}</h3><p>${b.author}</p></div>
@@ -1711,12 +2161,12 @@ VIEWS.unit = () => {
   <section class="section g g2" style="align-items:start">
     <div>
       <div class="section-head"><div><span class="eyebrow">study smarter</span><h2>Study guides</h2></div></div>
-      <details class="acc" open><summary><span class="ic sm c-accent">${icon("book")}</span>The Great Gatsby — Complete Study Guide<svg class="i chev"><use href="#i-chev"/></svg></summary>
-        <div class="acc-body"><p>Characters, symbols, themes, key quotes, and practice questions with answers.</p><div class="row" style="margin-top:12px"><button class="btn sm primary" data-act="guide">${icon("eye")} Open study guide</button></div></div></details>
+      ${BOOKS.filter(b => b.guide).map((b, i) => `<details class="acc" ${i ? "" : "open"}><summary><span class="ic sm c-accent">${icon("book")}</span>${b.title} — Complete Study Guide<svg class="i chev"><use href="#i-chev"/></svg></summary>
+        <div class="acc-body"><p>Characters, key ideas, themes, quotes, and practice questions with answers.</p><div class="row" style="margin-top:12px"><button class="btn sm primary" data-act="guide" data-id="${b.id}">${icon("eye")} Open study guide</button></div></div></details>`).join("")}
       <details class="acc"><summary><span class="ic sm c-rose">${icon("target")}</span>Unit ${U.number} Test Review<svg class="i chev"><use href="#i-chev"/></svg></summary>
         <div class="acc-body"><ul>
           <li><b>Format:</b> 20 multiple choice, 5 short-answer quote analyses, 1 constructed response.</li>
-          <li><b>Know:</b> major characters &amp; motivations, the 5 key symbols, and how “Harlem” connects to <i>A Raisin in the Sun</i>.</li>
+          <li><b>Know:</b> major characters &amp; motivations, the key ideas and themes in the study guide, and how the paired texts connect to <i>${BOOKS[0].title}</i>.</li>
           <li><b>Skills:</b> identify literary devices, explain how a quote develops theme, and embed evidence with MLA citations.</li>
           <li><b>Practice:</b> play <a class="link" href="#/play">Device Detective &amp; Who Said It?</a></li>
         </ul></div></details>
@@ -1735,28 +2185,27 @@ VIEWS.unit = () => {
 };
 MOUNT.unit = () => animateBars();
 
-function guideHTML() {
-  const G = GATSBY_GUIDE, wd = w => SITE.words.find(x => x.w === w);
-  return `<div class="row between no-print" style="margin-bottom:6px"><span class="eyebrow">study guide ✦</span></div>
-  <h2>The Great Gatsby</h2><p class="muted" style="margin-top:6px">F. Scott Fitzgerald · 1925 · Unit ${SITE.unit.number} study guide</p>
-  <div class="row no-print" style="margin:16px 0 6px"><button class="btn sm ghost" data-act="print">${icon("print")} Print / Save PDF</button><button class="btn sm ghost" data-act="dlguide">${icon("download")} Download text</button></div>
-  <details class="acc" open><summary><span class="ic sm c-accent">${icon("user")}</span>Characters<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${G.characters.map(([n, d]) => `<div class="char"><b>${n}</b><span>${d}</span></div>`).join("")}</div></div></details>
-  <details class="acc"><summary><span class="ic sm c-sage">${icon("bulb")}</span>Symbols<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${G.symbols.map(([n, d]) => `<div class="char"><b>${n}</b><span>${d}</span></div>`).join("")}</div></div></details>
-  <details class="acc"><summary><span class="ic sm c-plum">${icon("spark")}</span>Themes<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${G.themes.map(([n, d]) => `<div class="char"><b>${n}</b><span>${d}</span></div>`).join("")}</div></div></details>
-  <details class="acc"><summary><span class="ic sm c-mustard">${icon("quote")}</span>Key quotes<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body">${G.quotes.map(([q, w, d]) => `<div class="qcard"><q>${q}</q><p><b>${w}.</b> ${d}</p></div>`).join("")}</div></details>
-  <details class="acc"><summary><span class="ic sm c-sky">${icon("spark")}</span>Vocabulary<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${G.vocab.map(w => wd(w)).filter(Boolean).map(v => `<div class="char"><b>${v.w}</b><span><i>${v.pos}</i> — ${v.d}</span></div>`).join("")}</div></div></details>
+function bookById(id) { for (const g of GRADES) { const b = SITE.grades[g].books.find(x => x.id === id); if (b) return b; } return GR().books.find(x => x.guide); }
+function guideHTML(id) {
+  const b = bookById(id), G = b.guide, wd = w => SITE.words.find(x => x.w === w);
+  return `<span class="eyebrow">study guide ✦</span>
+  <h2>${b.title}</h2><p class="muted" style="margin-top:6px">${b.author} · ${b.year} · ${GR().label} study guide</p>
+  <div class="row no-print" style="margin:16px 0 6px"><button class="btn sm ghost" data-act="print">${icon("print")} Print / Save PDF</button><button class="btn sm ghost" data-act="dlguide" data-id="${b.id}">${icon("download")} Download text</button></div>
+  ${G.sections.map(([h, ic, col, rows], i) => `<details class="acc" ${i ? "" : "open"}><summary><span class="ic sm c-${col}">${icon(ic)}</span>${h}<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${rows.map(([n, d]) => `<div class="char"><b>${n}</b><span>${d}</span></div>`).join("")}</div></div></details>`).join("")}
+  ${G.quotes?.length ? `<details class="acc"><summary><span class="ic sm c-mustard">${icon("quote")}</span>Key quotes<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body">${G.quotes.map(([q, w, d]) => `<div class="qcard"><q>${q}</q><p><b>${w}.</b> ${d}</p></div>`).join("")}</div></details>` : ""}
+  ${G.vocab?.length ? `<details class="acc"><summary><span class="ic sm c-sky">${icon("spark")}</span>Vocabulary<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body"><div class="char-grid">${G.vocab.map(w => wd(w)).filter(Boolean).map(v => `<div class="char"><b>${v.w}</b><span><i>${v.pos}</i> — ${v.d}</span></div>`).join("")}</div></div></details>` : ""}
   <details class="acc"><summary><span class="ic sm c-rose">${icon("target")}</span>Practice questions<svg class="i chev"><use href="#i-chev"/></svg></summary><div class="acc-body">${G.practice.map(([q, a], i) => `<div class="reveal-a" style="margin-top:${i ? 16 : 0}px"><b>${i + 1}. ${q}</b><div><button class="btn sm soft c-rose no-print" style="margin-top:8px" data-act="reveal">${icon("eye")} Show a sample answer</button></div><div class="ans">${a}</div></div>`).join("")}</div></details>`;
 }
-function guideText() {
-  const G = GATSBY_GUIDE, L = [];
-  L.push("THE GREAT GATSBY — STUDY GUIDE", `${SITE.teacher.name} · ${SITE.teacher.course}`, "");
-  [["CHARACTERS", G.characters], ["SYMBOLS", G.symbols], ["THEMES", G.themes]].forEach(([h, arr]) => { L.push(h); arr.forEach(([a, b]) => L.push(`• ${a}: ${b}`)); L.push(""); });
-  L.push("KEY QUOTES"); G.quotes.forEach(([q, w, d]) => L.push(`“${q}” — ${w}\n   ${d}`)); L.push("");
+function guideText(id) {
+  const b = bookById(id), G = b.guide, L = [];
+  L.push(`${b.title.toUpperCase()} — STUDY GUIDE`, `${SITE.teacher.name} · ${GR().label}`, "");
+  G.sections.forEach(([h, , , rows]) => { L.push(h.toUpperCase()); rows.forEach(([a, c]) => L.push(`• ${a}: ${c}`)); L.push(""); });
+  if (G.quotes?.length) { L.push("KEY QUOTES"); G.quotes.forEach(([q, w, d]) => L.push(`“${q}” — ${w}\n   ${d}`)); L.push(""); }
   L.push("PRACTICE QUESTIONS"); G.practice.forEach(([q, a], i) => L.push(`${i + 1}. ${q}\n   Sample answer: ${a}`));
   return L.join("\n");
 }
 function openBook(id) {
-  const b = SITE.books.find(x => x.id === id); if (!b) return;
+  const b = bookById(id); if (!b) return;
   openModal(`<div class="g" style="grid-template-columns:minmax(0,180px) 1fr;gap:24px;align-items:start" id="bookTop">
       <div>${coverHTML(b, true)}</div>
       <div><span class="chip c-${b.statusColor}">${b.status}</span><h2 style="margin:10px 0 4px">${b.title}</h2><p class="muted">${b.author} · ${b.kind} · ${b.year}</p>
@@ -1764,7 +2213,7 @@ function openBook(id) {
         <div class="row" style="margin-top:16px">
           ${b.link ? `<a class="btn sm primary" href="${b.link}" target="_blank" rel="noopener">${icon("ext")} ${b.linkLabel}</a>` : `<span class="chip c-sky">${icon("book")} ${b.linkLabel}</span>`}
           ${b.pdf ? `<a class="btn sm ghost" href="${b.pdf}" target="_blank" rel="noopener">${icon("file")} PDF</a>` : ""}
-          ${b.guide ? `<button class="btn sm ghost" data-act="guide">${icon("eye")} Study guide</button>` : ""}
+          ${b.guide ? `<button class="btn sm ghost" data-act="guide" data-id="${b.id}">${icon("eye")} Study guide</button>` : ""}
         </div>
       </div></div>
     <hr class="divider">
@@ -1878,7 +2327,7 @@ function gameQuestions(id) {
   if (id === "device") return shuffle(DEVICES).slice(0, 8).map(d => ({ label: "Name that device", q: d[0], opts: [d[1], ...shuffle(DEVICE_NAMES.filter(n => n !== d[1])).slice(0, 3)], a: 0, why: `<b>${d[1]}:</b> ${d[2]}` }));
   if (id === "glitch") return shuffle(GLITCH).slice(0, 8).map(g => ({ label: "Find the glitch-free sentence", q: "Which sentence is 100% correct?", opts: g[0], a: 0, why: g[1] }));
   if (id === "remix") return shuffle(REMIX).slice(0, 7).map(r => ({ label: "Make it essay-ready", q: r[0], opts: r[1], a: 0, why: r[2] }));
-  if (id === "quotes") return shuffle(GATSBY_QUOTES).slice(0, 8).map(([q, who]) => ({ label: "Who said it?", q, opts: [who, ...shuffle(GQ_NAMES.filter(n => n !== who)).slice(0, 3)], a: 0, why: `That was <b>${who}</b>.` }));
+  const W = GR().whoSaid; if (id === "quotes") return shuffle(W.quotes).slice(0, 8).map(([q, who]) => ({ label: `Who said it? · ${W.edition}`, q, opts: [who, ...shuffle(W.names.filter(n => n !== who)).slice(0, 3)], a: 0, why: `That was <b>${who}</b>.` }));
   return [];
 }
 function recordGame(id, score, total) {
@@ -2142,7 +2591,7 @@ WT.mla = () => `
       <div class="form-grid">
         <div class="field"><label for="m_name">Your full name</label><input class="input" id="m_name" placeholder="Jordan Rivera" value="${esc(store.get("mlaName", ""))}"></div>
         <div class="field"><label for="m_teacher">Teacher</label><input class="input" id="m_teacher" value="${esc(SITE.teacher.name)}"></div>
-        <div class="field"><label for="m_course">Course</label><input class="input" id="m_course" value="${esc(SITE.teacher.course)}"></div>
+        <div class="field"><label for="m_course">Course</label><input class="input" id="m_course" value="${esc(GR().label)}"></div>
         <div class="field"><label for="m_date">Date</label><input class="input" id="m_date" value="${mlaDate(today())}"></div>
       </div>
       <div class="field" style="margin-top:14px"><label for="m_title">Essay title</label><input class="input" id="m_title" placeholder="The Light That Never Stays Green"></div>
@@ -2216,7 +2665,7 @@ VIEWS.resources = () => {
     <div>
       <div class="section-head"><div><span class="eyebrow">see it in action</span><h2>Sample MLA page</h2></div></div>
       <div class="out mla" style="margin-top:0;padding:28px 30px;box-shadow:var(--shadow)">
-        <div style="text-align:right">Rivera 1</div><div>Jordan Rivera</div><div>${SITE.teacher.name}</div><div>${SITE.teacher.course}</div><div>${mlaDate(today())}</div>
+        <div style="text-align:right">Rivera 1</div><div>Jordan Rivera</div><div>${SITE.teacher.name}</div><div>${GR().label}</div><div>${mlaDate(today())}</div>
         <div style="text-align:center">The Light That Never Stays Green</div>
         <div style="text-indent:.5in">In <i>The Great Gatsby</i>, F. Scott Fitzgerald uses the green light to reveal that the American Dream depends on longing. Gatsby stretches his arms toward it “in a curious way” (Fitzgerald 20)…</div>
       </div>
@@ -2236,7 +2685,7 @@ MOUNT.resources = () => rubricRender();
 
 /* ---------------- ABOUT ---------------- */
 VIEWS.about = () => {
-  const T = SITE.teacher, C = SITE.course;
+  const T = SITE.teacher, C = { ...SITE.course, ...GR().course };
   return `
   ${pageHead("nice to meet you ✦", `About ${T.name.replace("Mrs. ", "Mrs.&nbsp;")}`, T.tagline)}
   <section class="bio" style="margin-top:24px">
@@ -2248,7 +2697,8 @@ VIEWS.about = () => {
   </section>
 
   <section class="section" id="overview">
-    <div class="section-head"><div><span class="eyebrow">the big picture</span><h2>Course overview</h2></div><span class="chip c-sky">${icon("cap")} ${T.courseFull}</span></div>
+    <div class="section-head"><div><span class="eyebrow">the big picture</span><h2>Course overview</h2><p>Choose a grade to see its course description and year at a glance.</p></div></div>
+    ${gradeBar()}<div class="row" style="margin:-6px 0 18px"><span class="chip c-${GR().color}">${icon("cap")} ${GR().name}</span></div>
     <div class="g g2" style="align-items:start">
       <div class="stack">
         <div class="card pad-lg"><p style="font-size:1.06rem">${C.description}</p>
@@ -2289,7 +2739,7 @@ MOUNT.about = () => {
   $("#msgForm").addEventListener("submit", e => {
     e.preventDefault();
     const n = $("#f_name").value.trim(), r = $("#f_role").value, s = $("#f_subj").value, m = $("#f_msg").value.trim();
-    const url = `mailto:${SITE.teacher.email}?subject=${encodeURIComponent(`[${SITE.teacher.course}] ${s} — ${n}`)}&body=${encodeURIComponent(`${m}\n\n— ${n} (${r})`)}`;
+    const url = `mailto:${SITE.teacher.email}?subject=${encodeURIComponent(`[${grade ? GR().label : SITE.teacher.course}] ${s} — ${n}`)}&body=${encodeURIComponent(`${m}\n\n— ${n} (${r})`)}`;
     const w = window.open(url, "_blank"); if (!w) location.href = url;
     toast("Opening your email app…", "mail");
   });
@@ -2317,6 +2767,12 @@ function render(id, quiet) {
   document.title = id === "home" ? `${SITE.teacher.name}’s English · ${SITE.teacher.room}` : `${p.label} · ${SITE.teacher.name}’s English`;
   if (quiet) scrollTo(0, y); else scrollTo({ top: 0, behavior: "instant" in document.documentElement.style ? "instant" : "auto" });
 }
+function go(id) {
+  id = pageOf(id) ? id : "home";
+  closeModal();
+  try { if (location.hash !== "#/" + id) history.pushState(null, "", "#/" + id); } catch (e) { /* sandboxed embed: fine */ }
+  render(id);
+}
 function route() {
   const h = location.hash;
   if (h && !h.startsWith("#/")) return;
@@ -2327,15 +2783,18 @@ function route() {
 
 const ACT = {
   more: openMore,
+  grade: el => { setGrade(el.dataset.g); render(current, true); toast(`Showing ${GR().label}`, "cap"); },
+  pickgrade: el => { setGrade(el.dataset.g); closeModal(); go(current === "home" ? "unit" : current); toast(`Welcome to ${GR().label}!`, "cap"); },
+  gradepicker: openGradePicker,
   nextword: () => { wotdOffset++; const y = scrollY; render("home", true); scrollTo(0, y); },
   speak: el => speak(el.dataset.word),
   toggleday: el => el.closest(".day").classList.toggle("collapsed"),
   calnav: el => { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() + +el.dataset.dir, 1); calSel = null; $("#calCard").innerHTML = calHTML(); },
   calday: el => { calSel = calSel === el.dataset.day ? null : el.dataset.day; $("#calCard").innerHTML = calHTML(); },
   book: el => openBook(el.dataset.id),
-  guide: () => openModal(guideHTML(), null, "Gatsby study guide"),
+  guide: el => openModal(guideHTML(el.dataset.id), null, "Study guide"),
   print: printModal,
-  dlguide: () => download("Gatsby-Study-Guide.txt", guideText()),
+  dlguide: el => { const b = bookById(el.dataset.id); download(`${b.title.replace(/[^\w ]/g, "")} Study Guide.txt`, guideText(el.dataset.id)); },
   reveal: el => { const r = el.closest(".reveal-a"); r.classList.toggle("open"); el.innerHTML = r.classList.contains("open") ? icon("eye") + " Hide answer" : icon("eye") + " Show a sample answer"; },
   lesson: el => openLesson(el.dataset.id),
   lstep: el => lessonStep(el.dataset.id, +el.dataset.n),
@@ -2372,14 +2831,14 @@ const ACT = {
 function confirmSafe(msg) { try { return confirm(msg); } catch (e) { return true; } }
 
 document.addEventListener("click", e => {
+  const nav = e.target.closest('a[href^="#/"]');
+  if (nav && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(nav.getAttribute("href").slice(2)); return; }
   if (e.target.closest("[data-close]")) { closeModal(); return; }
   const a = e.target.closest("[data-act]");
   if (a && ACT[a.dataset.act]) {
     if (a.tagName !== "INPUT") e.preventDefault();
     ACT[a.dataset.act](a, e);
   }
-  const link = e.target.closest('a[href^="#/"]');
-  if (link && link.getAttribute("href") === location.hash) { closeModal(); scrollTo({ top: 0, behavior: "smooth" }); }
 });
 document.addEventListener("keydown", e => {
   const m = $("#modal"), open = m.classList.contains("open");
@@ -2395,19 +2854,20 @@ document.addEventListener("keydown", e => {
 });
 addEventListener("scroll", () => $("#topbar").classList.toggle("scrolled", scrollY > 8), { passive: true });
 addEventListener("hashchange", route);
+addEventListener("popstate", route);
 
 /* theme */
 function setTheme(t) {
-  document.documentElement.dataset.theme = t; store.set("theme", t);
+  document.documentElement.dataset.theme = t; store.set("theme2", t);
   $("#themeBtn").innerHTML = icon(t === "dark" ? "sun" : "moon");
   $("#themeBtn").setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
-  document.querySelector('meta[name=theme-color]').content = t === "dark" ? "#16130F" : "#FBF6EE";
+  document.querySelector('meta[name=theme-color]').content = t === "dark" ? "#2B3144" : "#F8F6F1";
 }
 $("#themeBtn").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
 
 /* boot */
-setTheme(store.get("theme", matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-buildNav(); buildFooter(); route();
+setTheme(store.get("theme2", "light"));   // always opens in light mode unless the student picks dusk mode
+buildNav(); buildFooter(); updateGradeChip(); route();
 </script>
 </body>
 </html>
