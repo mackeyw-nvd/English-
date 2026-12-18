@@ -795,6 +795,10 @@ const SITE = {
 
   announcement: {
     tag: "Heads up",
+    /* LIVE from Google Sheets: the TOP ROW of this published sheet is shown in the Heads-up bar.
+       Add new messages as a new row 1; older messages slide down and are ignored.
+       If the sheet can't be reached, the last message seen (or the text below) is shown instead. */
+    sheet: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSiZuPtDVezmC_Unf6z8zwQrzWmfVFseiHaNVeudgtxHUTrdDIkDkjZdzPW_qpCJWaIacx3kt1xuxn5/pub?output=csv",
     text: "Winter break starts Monday, Dec 21! Rest up (and maybe read something fun). We’re back Monday, Jan 4."
   },
 
@@ -1996,7 +2000,7 @@ VIEWS.home = () => {
   const tickHTML = tick.map(x => `<span>${x}</span>`).join("");
 
   return `
-  ${SITE.announcement?.text ? `<div class="announce rise c-accent"><span class="chip">${icon("mega")} ${SITE.announcement.tag}</span><span>${SITE.announcement.text}</span></div>` : ""}
+  ${SITE.announcement?.text ? `<div class="announce rise c-accent"><span class="chip">${icon("mega")} ${esc(SITE.announcement.tag)}</span><span class="announce-text">${esc(SITE.announcement.text)}</span></div>` : ""}
   <section class="hero">
     <div>
       <span class="eyebrow rise">welcome, readers &amp; writers</span>
@@ -2880,9 +2884,44 @@ function setTheme(t) {
 }
 $("#themeBtn").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
 
+/* live Heads-up bar: reads row 1 of the published Google Sheet */
+function parseCSV(t) {
+  const rows = [[]]; let f = "", q = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { rows.at(-1).push(f); f = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && t[i + 1] === "\n") i++; rows.at(-1).push(f); f = ""; rows.push([]); }
+    else f += c;
+  }
+  rows.at(-1).push(f);
+  return rows;
+}
+function showAnnouncement(text) {
+  if (text === SITE.announcement.text) return;
+  SITE.announcement.text = text;
+  if (current === "home") render("home", true);
+}
+async function loadAnnouncement() {
+  const A = SITE.announcement;
+  if (!A?.sheet) return;
+  try {
+    const r = await fetch(A.sheet + (A.sheet.includes("?") ? "&" : "?") + "_=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) return;
+    const top = (parseCSV(await r.text())[0] || []).map(c => c.trim()).filter(Boolean).join(" — ");
+    store.set("announce", top);
+    showAnnouncement(top);
+  } catch (e) { /* offline or blocked: keep the last message */ }
+}
+{ const cached = store.get("announce", null); if (cached !== null) SITE.announcement.text = cached; }
+
 /* boot */
 setTheme(store.get("theme2", "light"));   // always opens in light mode unless the student picks dusk mode
 buildNav(); buildFooter(); updateGradeChip(); route();
+loadAnnouncement();
+setInterval(loadAnnouncement, 5 * 60 * 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) loadAnnouncement(); });
 </script>
 </body>
 </html>
